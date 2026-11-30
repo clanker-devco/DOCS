@@ -39,7 +39,7 @@ Droids were removed, along with preclanks and the Legion API. `/droids/*` and th
 ## Flow
 
 - Work on a branch and open a PR to `main`. Never push to `main` or `release`.
-- CI (`.github/workflows/ci.yml`, workflow `Checks`) runs Format, Lint, Tests, Build and Links on every PR to `main` or `release`; the rulesets block merging until they pass.
+- CI (`.github/workflows/ci.yml`, workflow `Checks`) runs Format, Lint, Tests, Build and Links on every PR to `main` or `release`. Wait for them to pass before merging, even if GitHub does not block the merge.
 - Open a `main` -> `release` PR only when asked, and leave it for the owner to merge.
 - Commits: short lowercase messages (`docs: ...`, `fix: ...`, `chore: ...`), no AI attribution.
 - `npm run prepare` points git at `.githooks`: pre-commit formats staged scripts and config. Pushing runs no local checks.
