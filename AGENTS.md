@@ -12,7 +12,7 @@ Run from `mintlify/` (Node 22+, `npm ci --ignore-scripts` once if you need to ru
 - `npm run dev`: local preview on port 3001
 - `npm run import:api`, `npm run import:sdk`: convert generated reference Markdown (normally done by the upstream bots)
 
-Run only what answers a question. CI runs everything on the PR.
+Run only what answers a question. CI runs `format:check`, `lint`, `test`, `build`, `links` and `links:mint` on the PR, but not `check:preview`.
 
 ## How publishing works
 
