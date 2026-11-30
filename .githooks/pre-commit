@@ -1,6 +1,6 @@
 #!/bin/sh
 # Format staged scripts and config with Prettier and re-stage them. Pages are
-# synced from GitBook or generated, so they're left as they are. Bypass with --no-verify.
+# synced from GitBook or generated, so they're left as they are.
 files=$(git diff --cached --name-only --diff-filter=ACMR -- 'mintlify/scripts/*.mjs' '.github/*.yml' '.vscode/*.json' '.prettierrc.json')
 [ -z "$files" ] && exit 0
 # A checkout without dependencies installed commits as is.
