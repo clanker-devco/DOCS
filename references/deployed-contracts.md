@@ -4,6 +4,8 @@ The Clanker contract addresses appear below, grouped by chain and version. See [
 
 Clanker v5 launches are open on Base, BNB Chain, Monad, Robinhood Chain, X Layer, Arc and Elysium.
 
+Clanker v4 is closed to new launches. Existing v4 tokens keep trading and claiming fees. The mainnet v4 `Clanker` factories are deprecated and listed for reference and fee claims only.
+
 Chains with Clanker v5 come first, in the order Base, BNB Chain, Monad, Robinhood Chain, X Layer, Arc and Elysium. Retired chains follow, then testnets.
 
 Some v5 contracts use the same address on different chains. Identify each deployment by its chain ID and address.
@@ -70,6 +72,8 @@ Shared Uniswap v4 contracts and pair tokens on Base, from the [Uniswap v4 deploy
 <details>
 
 <summary>v4.0.0</summary>
+
+The `Clanker` factory is closed to new launches; reference and fee claims only.
 
 | Contract                     | Address                                    |
 | ---------------------------- | ------------------------------------------ |
@@ -182,6 +186,8 @@ Deployed on November 5, 2026. First block: 131,799,151.
 
 <summary>v4.0.0</summary>
 
+The `Clanker` factory is closed to new launches; reference and fee claims only.
+
 | Contract                     | Address                                    |
 | ---------------------------- | ------------------------------------------ |
 | Clanker                      | 0xea30438E0B5f99096cb05A8Da63be55A6A298F6a |
@@ -226,6 +232,8 @@ Deployed on November 5, 2026. First block: 119,585,470.
 
 <summary>v4.1.0</summary>
 
+The `Clanker` factory is closed to new launches; reference and fee claims only.
+
 | Contract                     | Address                                    |
 | ---------------------------- | ------------------------------------------ |
 | Clanker                      | 0xF9a0C289Eab6B571c6247094a853810987E5B26D |
@@ -268,6 +276,8 @@ Deployed on November 5, 2026. First block: 106,650,212.
 <details>
 
 <summary>v4.1.0</summary>
+
+The `Clanker` factory is closed to new launches; reference and fee claims only.
 
 | Contract                     | Address                                    |
 | ---------------------------- | ------------------------------------------ |
@@ -377,6 +387,8 @@ Clanker no longer supports Ethereum, Arbitrum One and Unichain, and new launches
 
 <summary>v4.0.0</summary>
 
+The `Clanker` factory is closed to new launches; reference and fee claims only.
+
 | Contract                     | Address                                    |
 | ---------------------------- | ------------------------------------------ |
 | Clanker                      | 0x6C8599779B03B00AAaE63C6378830919Abb75473 |
@@ -407,6 +419,8 @@ Clanker no longer supports Ethereum, Arbitrum One and Unichain, and new launches
 
 <summary>v4.0.0</summary>
 
+The `Clanker` factory is closed to new launches; reference and fee claims only.
+
 | Contract                     | Address                                    |
 | ---------------------------- | ------------------------------------------ |
 | Clanker                      | 0xEb9D2A726Edffc887a574dC7f46b3a3638E8E44f |
@@ -436,6 +450,8 @@ Clanker no longer supports Ethereum, Arbitrum One and Unichain, and new launches
 <details>
 
 <summary>v4.0.0</summary>
+
+The `Clanker` factory is closed to new launches; reference and fee claims only.
 
 | Contract                     | Address                                    |
 | ---------------------------- | ------------------------------------------ |

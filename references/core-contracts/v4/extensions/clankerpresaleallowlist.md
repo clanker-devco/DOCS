@@ -2,6 +2,10 @@
 
 **ClankerPresaleAllowlist** pairs with [**ClankerPresaleEthToCreator**](clankerpresaleethtocreator.md) so presale creators can control who can buy into a presale.
 
+{% hint style="info" %}
+Clanker v4 is closed to new launches. Existing v4 tokens keep trading and claiming fees. Presales are closed, so no new presale can use this allowlist.
+{% endhint %}
+
 ## Features
 
 * **Merkle root**: Presale owners can set a merkle root whose leaves list buyers and their allowed ETH amounts. The merkle root can be updated at any point during the presale.
@@ -10,9 +14,9 @@
 
 ## Initializing the presale
 
-To use this allowlist, set the `allowlist` argument of `startPresale()` to the ClankerPresaleAllowlist address when you create the presale.
+A presale used this allowlist by setting the `allowlist` argument of `startPresale()` to the ClankerPresaleAllowlist address when it was created.
 
-You can specify a merkle root at creation. If you don't, no one can buy into the presale until the presale owner takes a management action to allow buyers.
+A merkle root could be set at creation. If it wasn't, no one could buy into the presale until the presale owner takes a management action to allow buyers.
 
 ```solidity
 // format of initialization data
@@ -20,7 +24,7 @@ struct AllowlistInitializationData {
     bytes32 merkleRoot;
 }
 
-// method to call on ClankerPresaleEthToCreator
+// method that was called on ClankerPresaleEthToCreator
 function startPresale(
     ...
     address allowlist, // set to the ClankerPresaleAllowlist address

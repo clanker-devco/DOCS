@@ -2,6 +2,8 @@
 
 The **ClankerVault** extension lets a deployer lock a portion of the token supply for a single admin, with an optional linear vest.
 
+**Historical:** Clanker v4 is closed to new launches. Existing v4 tokens keep trading and claiming fees. Existing vaults still unlock and vest, and `claim()` still works.
+
 ## How it works
 
 The vault can be configured with an initial `lockupDuration` and an optional `vestingDuration`. The tokens are inaccessible until the `lockupDuration` passes, then vest linearly. The vault has a minimum lockup duration of 7 days and no required vesting duration.

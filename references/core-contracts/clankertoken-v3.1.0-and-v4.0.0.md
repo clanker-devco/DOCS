@@ -31,7 +31,7 @@ See the [Superchain documentation](https://docs.optimism.io/stack/interop/superc
 To bridge a token between Superchain-compatible chains, both chains must be in the same Superchain cluster. Before you bridge, check that the Clanker contract is set up on the target chain and that the target chain is in the same cluster.
 {% endhint %}
 
-Use `deployTokenZeroSupply()` to deploy a token with zero supply on a chain you want to bridge it to:
+`deployTokenZeroSupply()` deployed a token with zero supply on a chain you wanted to bridge it to. It is no longer available for new launches, because the v3.1 and v4 factories are closed:
 
 ```solidity
 // Use the same tokenConfig that was used to deploy the token on the

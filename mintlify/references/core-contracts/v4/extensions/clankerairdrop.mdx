@@ -4,6 +4,8 @@ title: "ClankerAirdrop"
 
 The **ClankerAirdrop** extension lets a deployer airdrop a portion of the token supply to recipients listed in a merkle root.
 
+**Historical:** Clanker v4 is closed to new launches. Existing v4 tokens keep trading and claiming fees. Recipients of existing airdrops can still claim.
+
 ## How it works
 
 To claim tokens, the recipient must have a leaf in the merkle root. The tokens can be configured with an initial `lockupDuration` and a follow-up `vestingDuration`. The tokens are inaccessible until the `lockupDuration` passes, then vest linearly. The airdrop has a minimum lockup duration of 1 day and no required vesting duration.

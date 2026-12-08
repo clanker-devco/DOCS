@@ -2,6 +2,8 @@
 
 **ClankerMevModule2BlockDelay** is Clanker's fallback MEV module. It blocks swaps on a new pool until 2 blocks after deployment.
 
+**Historical:** Clanker v4 is closed to new launches. Existing v4 tokens keep trading and claiming fees.
+
 ## Why the delay exists
 
 Clanker uses this module (**ClankerMevModuleDelay**) on chains where no other MEV module is suitable. The delay stops Clanker deployments from causing gas spikes.
