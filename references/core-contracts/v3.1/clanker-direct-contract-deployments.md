@@ -1,10 +1,12 @@
 # Clanker (Direct Contract Deployments)
 
-The v3.1 **Clanker** contract deploys a token, creates its Uniswap v3 pool and places single-sided liquidity in one call to `deployToken()`.
+The v3.1 **Clanker** contract deployed a token, created its Uniswap v3 pool and placed single-sided liquidity in one call to `deployToken()`.
+
+Clanker v3.1 is closed to new launches. Existing v3.1 tokens keep trading and claiming fees.
 
 ## Deploying a token
 
-Tokens are deployed through the Clanker contract's `deployToken` function:
+Tokens were deployed through the Clanker contract's `deployToken` function:
 
 ```solidity
 /**

@@ -6,7 +6,7 @@ Whenever you launch a token, set clear expectations with your community, traders
 
 ## Choosing a pair token
 
-Every Clanker token trades against a pair token. A Clanker v5 token pairs with ETH or USDC. A v4 token can pair with any ERC-20, though a token with deep liquidity trades best. See this [example of a v4 token paired with another Clanker token](https://github.com/clanker-devco/clanker-sdk/blob/main/examples/v4/customPair.ts).
+Every Clanker token trades against a pair token. A Clanker v5 token pairs with ETH or USDC. A v4 token could pair with any ERC-20, though a token with deep liquidity trades best. This [example of a v4 token paired with another Clanker token](https://github.com/clanker-devco/clanker-sdk/blob/main/examples/v4/customPair.ts) is historical, since v4 is closed to new launches.
 
 ### USDC
 

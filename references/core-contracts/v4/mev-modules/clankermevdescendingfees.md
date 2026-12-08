@@ -2,6 +2,8 @@
 
 **ClankerMevDescendingFees** is a MEV module that charges snipers higher fees by starting the LP fee high and lowering it over a short period after launch.
 
+**Historical:** Clanker v4 is closed to new launches. Existing v4 tokens keep trading and claiming fees.
+
 ## How it works
 
 Deployers specify a starting LP fee (up to 80%), an ending fee and a time to descend (up to 2 minutes). Clanker's original recommended configuration starts effective fees at 80% and descends to 5% over 30 seconds, after which the pool's normal fee behavior starts. The clanker.world form's default is 80% to 5% over 15 seconds. For the reasoning behind these choices, see the Clanker [v4 sniper activity writeup](https://paragraph.com/@clankerworld/clanker-v4_1-sniper-tech).

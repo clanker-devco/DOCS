@@ -2,7 +2,9 @@
 
 The **ClankerPresaleEthToCreator** extension runs a presale where the raised ETH goes to the presale's creator instead of being deposited into the liquidity pool.
 
-This presale isn't permissionless. If your team wants to use it, reach out to the Clanker team.
+{% hint style="info" %}
+Clanker v4 is closed to new launches, so presales are closed. `endPresale()` reverts because it deploys the token through the deprecated v4 factory. A presale that wasn't ended becomes refundable 3 days after its end time, and buyers withdraw their ETH with `withdrawFromPresale()`. Existing v4 tokens keep trading and claiming fees.
+{% endhint %}
 
 ## Features
 
@@ -16,7 +18,7 @@ The Clanker team takes a 0% cut of funds raised in successful presales. All ETH 
 
 ## Creating a presale
 
-Presale creators provide the following to start a presale:
+Presales were started by the Clanker team (`startPresale()` is admin-only) with the following:
 
 * **`presaleDuration`**: Maximum amount of time to run the presale.
 * **`maxEthGoal`**: Maximum amount of ETH to raise. If this is hit, the presale stops accepting new bids and the token can be launched immediately.
@@ -28,7 +30,7 @@ Presale creators provide the following to start a presale:
 * **`allowlist`** (optional): Address of the allowlist module used to manage the presale.
 * **`allowlistInitializationData`** (optional): ABI-encoded data to pass to the allowlist module, if one is set.
 
-Each presale receives a `presaleId`.
+Each presale received a `presaleId`.
 
 ```solidity
 function startPresale(
@@ -76,7 +78,7 @@ function withdrawFromPresale(
 
 ## Ending a presale
 
-A presale ends either with a token deployment (success) or with all buyers able to withdraw their funds fee-free (failure). Presales are ended by calling `endPresale()`:
+A presale ended either with a token deployment (success) or with all buyers able to withdraw their funds fee-free (failure). Presales were ended by calling `endPresale()`, which now reverts because it deploys the token through the deprecated v4 factory:
 
 ```solidity
 function endPresale(uint256 presaleId, bytes32 salt) external;
@@ -88,7 +90,7 @@ Presale tokens can be deployed in three scenarios:
 2. The `minEthGoal` was hit and the `presaleDuration` has passed.
 3. The `minEthGoal` is hit and the presale owner requests to end early.
 
-In scenarios (1) and (2), the presale owner has one day where only they can deploy the token. After that day, anyone can select a salt and end the presale. If three days pass in total without anyone ending the presale, it is considered failed and buyers can recover their funds through `withdrawFromPresale()`.
+In scenarios (1) and (2), the presale owner has one day where only they can deploy the token. After that day, anyone can select a salt and end the presale. If three days pass in total without anyone ending the presale, it is considered failed and buyers can recover their funds through `withdrawFromPresale()`. Since v4 closed, every presale that wasn't ended takes this path.
 
 ## Claiming
 
