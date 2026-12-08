@@ -6,11 +6,11 @@ The quote token, also called the pair token, is the token a Clanker token is pai
 
 Each chain's v5 factory keeps its own list of registered pair tokens, and a v5 token can launch against any of them. The factory sets each pair's starting price, so the starting market cap depends on the pair. Rewards and dividends are paid in the pair token. In a v5 pool the native coin is the zero address.
 
-The lists below were read from each factory with `quoteConfig(address)`, which returns whether a token is registered and its decimals. Last updated on November 28, 2026. Registrations can change for future launches. Existing pools keep the pair they launched with.
+The lists below were read from each factory with `quoteConfig(address)`, which returns whether a token is registered and its decimals. Last updated on December 8, 2026. Registrations can change for future launches. Existing pools keep the pair they launched with.
 
 | Chain | Native and stablecoin pairs | Crypto pairs | Stock tokens |
 | --- | --- | --- | --- |
-| [Base](#base-8453) | ETH, USDC | 17 | 438 |
+| [Base](#base-8453) | ETH, USDC | 17 | 481 |
 | [BNB Chain](#bnb-chain-56) | BNB, USDC | — | 21 |
 | [Monad](#monad-143) | MON, USDC | 1 | 10 |
 | [Robinhood Chain](#robinhood-chain-4663) | ETH, USDG | — | 194 |
@@ -46,7 +46,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 
 <details>
 
-<summary>438 stock tokens</summary>
+<summary>481 stock tokens</summary>
 
 | Symbol | Name                                        | Address                                    | Decimals |
 | ------ | ------------------------------------------- | ------------------------------------------ | -------- |
@@ -62,6 +62,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | ACMRc  | ACM Research, Inc.                          | 0xB200000000000000000000Bd0EA991Ec5B5A8A03 | 8        |
 | ADBEc  | Adobe Inc.                                  | 0xB20000000000000000000034533Ed3961f222Cd4 | 8        |
 | ADIc   | Analog Devices, Inc.                        | 0xB200000000000000000000c33e458d1f892A7917 | 8        |
+| ADMAc  | ADMA Biologics, Inc.                        | 0xB200000000000000000000d227F83fe318931fc7 | 8        |
 | ADSKc  | Autodesk, Inc.                              | 0xb200000000000000000000aA6470078CC929CF50 | 8        |
 | AEHRc  | Aehr Test Systems                           | 0xb2000000000000000000001775Bd17f2289DE527 | 8        |
 | AEOc   | American Eagle Outfitters, Inc.             | 0xB2000000000000000000006064f8EC027f042294 | 8        |
@@ -71,31 +72,39 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | ALLc   | The Allstate Corporation                    | 0xb2000000000000000000009B05748Ece723cc6A6 | 8        |
 | ALNTc  | Allient Inc.                                | 0xB20000000000000000000011EEA811eAEdb29156 | 8        |
 | AMATc  | Applied Materials, Inc.                     | 0xb2000000000000000000009C1A6794874DdAb197 | 8        |
+| AMBQc  | Ambiq Micro, Inc.                           | 0xB200000000000000000000dB2EEE4ED9679CA6B5 | 8        |
 | AMCc   | AMC Entertainment Holdings, Inc.            | 0xB200000000000000000000CD7e6b8042cb7c2BB5 | 8        |
 | AMDc   | Advanced Micro Devices, Inc.                | 0xB2000000000000000000000d8Ce462E99ee7A47B | 8        |
 | AMGNc  | Amgen Inc.                                  | 0xB20000000000000000000049d38a179C97E33381 | 8        |
 | AMKRc  | Amkor Technology, Inc.                      | 0xb2000000000000000000002C8b0e3d7Ff26f81a0 | 8        |
 | AMPXc  | Amprius Technologies, Inc.                  | 0xB2000000000000000000007c7088757Cb3703648 | 8        |
 | AMZNc  | Amazon.com Inc.                             | 0xb200000000000000000000d9192b6B456483C2E8 | 8        |
+| ANABc  | AnaptysBio, Inc.                            | 0xB20000000000000000000033C413E9C60Ca72224 | 8        |
 | ANETc  | Arista Networks, Inc.                       | 0xB200000000000000000000E71D4E45D1421251cb | 8        |
 | ANFc   | Abercrombie & Fitch Co.                     | 0xb20000000000000000000019641B253b3e2c8A24 | 8        |
 | ANNXc  | Annexon, Inc.                               | 0xB200000000000000000000473F033036350312Da | 8        |
 | ANTc   | Anthropic, PBC                              | 0xb20000000000000000000016e38FD364d271Ba28 | 8        |
 | APLDc  | Applied Digital Corporation                 | 0xb2000000000000000000007Cbdf8fa3861E51721 | 8        |
 | APPc   | AppLovin Corporation                        | 0xb20000000000000000000006f910a0e7BBD3c168 | 8        |
+| ARDXc  | Ardelyx, Inc.                               | 0xb200000000000000000000e649C3975Da76D336D | 8        |
 | ARMc   | Arm Holdings plc                            | 0xB20000000000000000000026215D755356E5043f | 8        |
+| ARQTc  | Arcutis Biotherapeutics, Inc.               | 0xB2000000000000000000009a939D1e9e1b909251 | 8        |
 | ASSTc  | Strive, Inc.                                | 0xb2000000000000000000002Cd78D7C981e97c330 | 8        |
 | ASTSc  | AST SpaceMobile, Inc.                       | 0xB200000000000000000000B1a29cF17A1819288a | 8        |
 | AURc   | Aurora Innovation, Inc.                     | 0xb200000000000000000000cF62D7125cC77D2F96 | 8        |
 | AVAVc  | AeroVironment, Inc.                         | 0xb200000000000000000000D0d00a5e1f2D2eb61A | 8        |
 | AVGOc  | Broadcom Inc.                               | 0xB200000000000000000000Fc737aeA6196aB5a4c | 8        |
+| AVTXc  | Avalo Therapeutics, Inc.                    | 0xB2000000000000000000007cB36dD99e733e56c6 | 8        |
 | AXONc  | Axon Enterprise, Inc.                       | 0xb2000000000000000000004cc3E96cEb78541d33 | 8        |
 | AXPc   | American Express Company                    | 0xb2000000000000000000009CFe164A21cB5a11C5 | 8        |
+| AXSMc  | Axsome Therapeutics, Inc.                   | 0xb200000000000000000000c6a2d6413925fC136f | 8        |
 | AXTIc  | AXT Inc                                     | 0xb200000000000000000000A640Ec8C1de0EFb484 | 8        |
 | BAc    | The Boeing Company                          | 0xB200000000000000000000Fd10D35a781efB5C2F | 8        |
 | BACc   | Bank of America Corporation                 | 0xB200000000000000000000E3e784CDF88Df2959d | 8        |
 | BALLc  | Ball Corporation                            | 0xb200000000000000000000747BFfA52Fe2C2510B | 8        |
 | BBAIc  | BigBear.ai Holdings, Inc.                   | 0xb200000000000000000000898eD394469DB1845C | 8        |
+| BBWIc  | Bath & Body Works, Inc.                     | 0xb200000000000000000000935d115e89010E4e0C | 8        |
+| BCRXc  | BioCryst Pharmaceuticals, Inc.              | 0xb200000000000000000000675818e8a4AcA737B0 | 8        |
 | BEAMc  | Beam Therapeutics Inc.                      | 0xB200000000000000000000dA21e7163dC02c0616 | 8        |
 | BEc    | Bloom Energy Corporation                    | 0xb20000000000000000000016f9dfe862feBA122b | 8        |
 | BIDUc  | Baidu, Inc.                                 | 0xb200000000000000000000d2b7D9aeE52F6C6BEf | 8        |
@@ -132,6 +141,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | CHWYc  | Chewy, Inc.                                 | 0xb200000000000000000000A5E12a1842DfcDb118 | 8        |
 | CIENc  | Ciena Corporation                           | 0xB2000000000000000000008258e8647CEa5F4A19 | 8        |
 | CIFRc  | Cipher Digital Inc.                         | 0xB200000000000000000000690275843B6e246286 | 8        |
+| CLDXc  | Celldex Therapeutics, Inc.                  | 0xB2000000000000000000006e57824DaFb1b66f21 | 8        |
 | CLFc   | Cleveland-Cliffs Inc.                       | 0xb200000000000000000000bf75A42183508f2614 | 8        |
 | CLOVc  | Clover Health Investments, Corp.            | 0xb20000000000000000000055e63C4c1cDC6b7A36 | 8        |
 | CLSKc  | CleanSpark, Inc.                            | 0xB200000000000000000000fa63cFFF5c794dbB95 | 8        |
@@ -140,8 +150,10 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | COHRc  | Coherent Corp.                              | 0xB200000000000000000000A8C925F62e6D194715 | 8        |
 | COHUc  | Cohu, Inc.                                  | 0xb20000000000000000000007b4Fcc48E2d70dCc6 | 8        |
 | COINc  | Coinbase Global Inc.                        | 0xb200000000000000000000c85a31389D71F3ecfb | 8        |
+| COLLc  | Collegium Pharmaceutical, Inc.              | 0xB200000000000000000000837A87D5b129bf756e | 8        |
 | COMPc  | Compass, Inc.                               | 0xB200000000000000000000A1d16a625A68F38811 | 8        |
 | COPc   | ConocoPhillips                              | 0xB200000000000000000000eC622942B76a2d3b21 | 8        |
+| CORTc  | Corcept Therapeutics Incorporated           | 0xB2000000000000000000007EcCD52cEda8960c32 | 8        |
 | CORZc  | Core Scientific, Inc.                       | 0xB2000000000000000000001aaa9010Cd65f82c5E | 8        |
 | CPNGc  | Coupang, Inc.                               | 0xB20000000000000000000038e9982fE875b7E066 | 8        |
 | CRCLc  | Circle Internet Group Inc.                  | 0xB20000000000000000000019f6E7C675b73C2e4D | 8        |
@@ -168,13 +180,16 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | DNUTc  | Krispy Kreme, Inc.                          | 0xB2000000000000000000005c41b0018612629072 | 8        |
 | DOCNc  | DigitalOcean Holdings, Inc.                 | 0xB20000000000000000000005bEFA57b9B871E737 | 8        |
 | DRIc   | Darden Restaurants, Inc.                    | 0xB2000000000000000000008451dB06977dEF7b3A | 8        |
+| DTEc   | DTE Energy Company                          | 0xB200000000000000000000238d18CEEdc0d8fFb5 | 8        |
 | DUOLc  | Duolingo, Inc.                              | 0xb200000000000000000000A613D12dEAfBBb1Db7 | 8        |
+| DXCc   | DXC Technology Company                      | 0xb2000000000000000000008292436d44743BFd96 | 8        |
 | EATc   | Brinker International, Inc.                 | 0xB200000000000000000000808E9CCA9ED8e4Da61 | 8        |
 | EBAYc  | eBay Inc.                                   | 0xB2000000000000000000007578836b0Ff7780EB4 | 8        |
 | ELFc   | e.l.f. Beauty, Inc.                         | 0xb2000000000000000000006b7f6966EE0453E251 | 8        |
 | EMRc   | Emerson Electric Co.                        | 0xB200000000000000000000FCD9C2A4Ee4A2B5481 | 8        |
 | ENPHc  | Enphase Energy, Inc.                        | 0xB2000000000000000000007a90b2D9Ed101035A8 | 8        |
 | ENVXc  | Enovix Corporation                          | 0xB200000000000000000000BBc68170Eb0b049E42 | 8        |
+| EPAMc  | EPAM Systems, Inc.                          | 0xB200000000000000000000e6EEB25F3917454Cc7 | 8        |
 | ESc    | Eversource Energy                           | 0xb200000000000000000000E90b1aC2DA02106417 | 8        |
 | ETSYc  | Etsy, Inc.                                  | 0xB200000000000000000000Ba75b2046AAD1C0a13 | 8        |
 | EVERc  | EverQuote, Inc.                             | 0xb200000000000000000000ad4Ca95Ce451578243 | 8        |
@@ -199,6 +214,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | GEMIc  | Gemini Space Station, Inc.                  | 0xB2000000000000000000009C52748e1D1Cbd5fd6 | 8        |
 | GERNc  | Geron Corporation                           | 0xB2000000000000000000008310362a22b2F33304 | 8        |
 | GILDc  | Gilead Sciences, Inc.                       | 0xb200000000000000000000AcccFe56da68b19a0D | 8        |
+| GLUEc  | Monte Rosa Therapeutics, Inc.               | 0xb200000000000000000000c5C66837C8cEbF2Dfe | 8        |
 | GLWc   | Corning Incorporated                        | 0xB2000000000000000000008C06c1B3E7590ac982 | 8        |
 | GLXYc  | Galaxy Digital Inc.                         | 0xB2000000000000000000006de7888c3FffD803ac | 8        |
 | GMEc   | GameStop Corp.                              | 0xb2000000000000000000007790ed6E48e06eD935 | 8        |
@@ -209,6 +225,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | GSc    | The Goldman Sachs Group, Inc.               | 0xB200000000000000000000a82a0C88DD258eD141 | 8        |
 | GTc    | The Goodyear Tire & Rubber Company          | 0xb200000000000000000000264d3A9dea68aA6631 | 8        |
 | GTLBc  | GitLab Inc.                                 | 0xb200000000000000000000df14B76C292A32982d | 8        |
+| HALOc  | Halozyme Therapeutics, Inc.                 | 0xB20000000000000000000047a6EDD44359F79A9e | 8        |
 | HDc    | The Home Depot, Inc.                        | 0xB200000000000000000000b11c7e7295fE11fBa7 | 8        |
 | HEc    | Hawaiian Electric Industries, Inc.          | 0xb200000000000000000000D2a1ee1F57Be718E71 | 8        |
 | HIMSc  | Hims & Hers Health, Inc.                    | 0xB20000000000000000000043a599976181Bcf336 | 8        |
@@ -226,15 +243,21 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | HYMCc  | Hycroft Mining Holding Corporation          | 0xb200000000000000000000fbC17101E786511A5E | 8        |
 | IBMc   | International Business Machines Corporation | 0xb2000000000000000000009DB9ea88c3583B1EC8 | 8        |
 | IBRXc  | ImmunityBio, Inc.                           | 0xB20000000000000000000077D13D6c79B6C11c5A | 8        |
+| IMMXc  | Immix Biopharma, Inc.                       | 0xB2000000000000000000002dD78499a8d966BedE | 8        |
+| INBXc  | Inhibrx Biosciences, Inc.                   | 0xb2000000000000000000000EE7e0F15C17cfeaA7 | 8        |
 | INCYc  | Incyte Corporation                          | 0xb200000000000000000000A2fda6767891924F2d | 8        |
 | INFQc  | Infleqtion, Inc.                            | 0xb200000000000000000000b387255897C96fA9B1 | 8        |
 | INFYc  | Infosys Limited                             | 0xb200000000000000000000F6b0417af5F52341FC | 8        |
+| INODc  | Innodata Inc.                               | 0xB200000000000000000000c72eF08AAE0A18AAcF | 8        |
+| INSMc  | Insmed Incorporated                         | 0xB200000000000000000000f172eB345a07c963Ea | 8        |
 | INTCc  | Intel Corporation                           | 0xB2000000000000000000004AFF16039bA04bdFBc | 8        |
 | INTUc  | Intuit Inc.                                 | 0xb200000000000000000000989432cD85947EE845 | 8        |
 | IONQc  | IonQ, Inc.                                  | 0xb20000000000000000000058F143099d5F79b0ec | 8        |
 | IONSc  | Ionis Pharmaceuticals, Inc.                 | 0xB2000000000000000000001997390508A5617d47 | 8        |
 | IOTc   | Samsara Inc.                                | 0xB200000000000000000000828945c9970fe196b3 | 8        |
+| IPGPc  | IPG Photonics Corporation                   | 0xB200000000000000000000bD3B33215F594C3864 | 8        |
 | IRONc  | Disc Medicine, Inc.                         | 0xb200000000000000000000bfeaBea0524c94AF03 | 8        |
+| IRWDc  | Ironwood Pharmaceuticals, Inc.              | 0xb2000000000000000000007B4Cae7584CdAE2eE9 | 8        |
 | ISRGc  | Intuitive Surgical, Inc.                    | 0xB2000000000000000000002F7Bd112b645574214 | 8        |
 | ITc    | Gartner, Inc.                               | 0xB20000000000000000000042CBbae483635C3774 | 8        |
 | JACKc  | Jack in the Box Inc.                        | 0xb200000000000000000000B44f193b3fFdF17037 | 8        |
@@ -246,6 +269,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | KMBc   | Kimberly-Clark Corporation                  | 0xB200000000000000000000A8F1c97d05a15e89e2 | 8        |
 | KOc    | The Coca-Cola Company                       | 0xb200000000000000000000ffef181DB6dC5ed6A3 | 8        |
 | KODKc  | Eastman Kodak Company                       | 0xb200000000000000000000a63E35E673e3776B88 | 8        |
+| KOPNc  | Kopin Corporation                           | 0xB200000000000000000000584316B78ae62565Fd | 8        |
 | KRMNc  | Karman Holdings Inc.                        | 0xB200000000000000000000A70e43DfF7aCC203B0 | 8        |
 | KSSc   | Kohl's Corporation                          | 0xB200000000000000000000105A1f43ff3605C5De | 8        |
 | KTOSc  | Kratos Defense & Security Solutions, Inc.   | 0xB200000000000000000000e47c019ec313AaD347 | 8        |
@@ -264,6 +288,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | LWLGc  | Lightwave Logic, Inc.                       | 0xb200000000000000000000Ba4309E1E35bc09F54 | 8        |
 | LYFTc  | Lyft, Inc.                                  | 0xB20000000000000000000005717Baa337022c782 | 8        |
 | LYVc   | Live Nation Entertainment, Inc.             | 0xb2000000000000000000001347ccD9e83d5Bf3e0 | 8        |
+| MANEc  | Veradermics, Incorporated                   | 0xb200000000000000000000E547F9DC9499D79625 | 8        |
 | MARAc  | MARA Holdings, Inc.                         | 0xB200000000000000000000a310e034E09186Fb2d | 8        |
 | MCDc   | McDonald's Corporation                      | 0xb200000000000000000000d2f4cf2f7DEBB244BB | 8        |
 | MDBc   | MongoDB, Inc.                               | 0xB20000000000000000000086ffFb23cBfbb1F1D8 | 8        |
@@ -271,6 +296,8 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | MEDc   | Medifast, Inc.                              | 0xb200000000000000000000C7d6120C543159aC73 | 8        |
 | METAc  | Meta Platforms Inc.                         | 0xb2000000000000000000008bC8786B856E61707C | 8        |
 | MIRc   | Mirion Technologies, Inc.                   | 0xb20000000000000000000009614107be6f562BA8 | 8        |
+| MIRMc  | Mirum Pharmaceuticals, Inc.                 | 0xb200000000000000000000eE36d68cbA26e46C1A | 8        |
+| MNKDc  | MannKind Corporation                        | 0xB2000000000000000000000Da4a3Bd919C4C4408 | 8        |
 | MNSTc  | Monster Beverage Corporation                | 0xb2000000000000000000005BCdE0a6926919FEF9 | 8        |
 | MPc    | MP Materials Corp.                          | 0xB2000000000000000000003958003d801724F9d3 | 8        |
 | MRKc   | Merck & Co., Inc.                           | 0xb200000000000000000000241fe94fe97FcBf034 | 8        |
@@ -311,6 +338,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | OMERc  | Omeros Corporation                          | 0xb200000000000000000000178D4c37485ea47eF6 | 8        |
 | ONc    | ON Semiconductor Corporation                | 0xB20000000000000000000085367ee92c15B5F613 | 8        |
 | ONDSc  | Ondas Inc.                                  | 0xB200000000000000000000e7137cA231c5e35f25 | 8        |
+| ONTOc  | Onto Innovation Inc.                        | 0xb200000000000000000000d8E05C498d81D2ee89 | 8        |
 | OPADc  | Offerpad Solutions Inc.                     | 0xB2000000000000000000003086b1355bd43e25Da | 8        |
 | OPENc  | Opendoor Technologies Inc.                  | 0xb200000000000000000000259694B27Bf052E7d7 | 8        |
 | OPNWc  | OpenWorld, Inc.                             | 0xb2000000000000000000002a3E91E59fFc3CeD94 | 8        |
@@ -320,12 +348,15 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | OWLc   | Blue Owl Capital Inc.                       | 0xb200000000000000000000b1E11478cdd89Ef7B2 | 8        |
 | PANWc  | Palo Alto Networks, Inc.                    | 0xb2000000000000000000008b934a18e189efe90f | 8        |
 | PATHc  | UiPath, Inc.                                | 0xB2000000000000000000006D02167C4864e72bD2 | 8        |
+| Pc     | Everpure, Inc.                              | 0xB200000000000000000000edA6Af31FC74a03054 | 8        |
 | PCTc   | PureCycle Technologies, Inc.                | 0xB200000000000000000000796c05DD2536C7f91c | 8        |
+| PCVXc  | Vaxcyte, Inc.                               | 0xB200000000000000000000AC0B2Fac555D4BF264 | 8        |
 | PDDc   | PDD Holdings Inc.                           | 0xB200000000000000000000c8A7223510467D8563 | 8        |
 | PENGc  | Penguin Solutions, Inc.                     | 0xb200000000000000000000EF65AFE26a07bab24e | 8        |
 | PEPc   | PepsiCo, Inc.                               | 0xB2000000000000000000006d1bC7Faa266Eb099D | 8        |
 | PFEc   | Pfizer Inc                                  | 0xB20000000000000000000018FE7eC7d6DfeeB528 | 8        |
 | PGc    | The Procter & Gamble Company                | 0xb200000000000000000000c25611C4BdA138d298 | 8        |
+| PHATc  | Phathom Pharmaceuticals, Inc.               | 0xB200000000000000000000b5D38f253f432Df018 | 8        |
 | PINSc  | Pinterest, Inc.                             | 0xB2000000000000000000001dFD8c413Ecd6EC630 | 8        |
 | PLAYc  | Dave & Buster’s Entertainment, Inc.         | 0xB20000000000000000000087d144F2C70cd1A5F6 | 8        |
 | PLc    | Planet Labs PBC                             | 0xB200000000000000000000cB6B2f4e33f0471556 | 8        |
@@ -333,9 +364,11 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | PLTRc  | Palantir Technologies Inc.                  | 0xb2000000000000000000007d16372840dF4dAbbe | 8        |
 | PLUGc  | Plug Power Inc.                             | 0xB200000000000000000000C6dbAe193C95C4E056 | 8        |
 | PMc    | Philip Morris International Inc.            | 0xB2000000000000000000008FC2A8C23cf5937b66 | 8        |
+| PRAXc  | Praxis Precision Medicines, Inc.            | 0xb20000000000000000000060b0B6e14c9BBd1939 | 8        |
 | PRc    | Permian Resources Corporation               | 0xB200000000000000000000a0390525880C1ac72B | 8        |
 | PRMEc  | Prime Medicine, Inc.                        | 0xb200000000000000000000351bd76098B359ADa8 | 8        |
 | PSc    | Pershing Square Inc.                        | 0xb200000000000000000000A071d80FA5B480c448 | 8        |
+| PTGXc  | Protagonist Therapeutics, Inc.              | 0xB200000000000000000000eE08e8330c9BD8dE2A | 8        |
 | PTONc  | Peloton Interactive, Inc.                   | 0xB2000000000000000000009272A491812842Aa84 | 8        |
 | PUMPc  | ProPetro Holding Corp.                      | 0xB200000000000000000000E1b0b17fD671771813 | 8        |
 | PURRc  | Hyperliquid Strategies Inc                  | 0xB20000000000000000000065ca0F772a5502E976 | 8        |
@@ -362,6 +395,8 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | RIVNc  | Rivian Automotive, Inc.                     | 0xB2000000000000000000003e4249C65bd6c037d9 | 8        |
 | RKLBc  | Rocket Lab Corporation                      | 0xb200000000000000000000e8E50CBbb9a3861a3C | 8        |
 | RKTc   | Rocket Companies, Inc.                      | 0xb200000000000000000000000D3176ee4af1102d | 8        |
+| RLAYc  | Relay Therapeutics, Inc.                    | 0xb200000000000000000000cFc4750e6EDbA676e2 | 8        |
+| RMBSc  | Rambus Inc.                                 | 0xb2000000000000000000009A011B0f3d531e045A | 8        |
 | ROKc   | Rockwell Automation, Inc.                   | 0xb200000000000000000000252C42b75F49DacF59 | 8        |
 | ROOTc  | Root, Inc.                                  | 0xB2000000000000000000004AA2B559CA0a0bbF5D | 8        |
 | RRc    | Richtech Robotics Inc.                      | 0xB20000000000000000000020790305A981E88a67 | 8        |
@@ -369,6 +404,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | RUMc   | RUM Group Inc.                              | 0xb2000000000000000000000F28146Eb28ea2835B | 8        |
 | RUNc   | Sunrun Inc.                                 | 0xb200000000000000000000b1b9200405Fb52A8cF | 8        |
 | RXRXc  | Recursion Pharmaceuticals, Inc.             | 0xb200000000000000000000501Ef81F911eB57656 | 8        |
+| RXTc   | Rackspace Technology, Inc.                  | 0xb200000000000000000000604233eC314D321265 | 8        |
 | SAILc  | SailPoint, Inc.                             | 0xb2000000000000000000005f70980A7864dA6FA6 | 8        |
 | SAMc   | The Boston Beer Company, Inc.               | 0xb200000000000000000000e410ae30ABDdA3Aee0 | 8        |
 | SANAc  | Sana Biotechnology, Inc.                    | 0xb200000000000000000000Bc043Cf5053540A588 | 8        |
@@ -393,6 +429,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | SMMTc  | Summit Therapeutics Inc.                    | 0xb200000000000000000000Bd5C201c8b3030EfC2 | 8        |
 | SMPLc  | The Simply Good Foods Company               | 0xB2000000000000000000001409f816682b7772b7 | 8        |
 | SMRc   | NuScale Power Corporation                   | 0xb200000000000000000000978546Fe604b8dcbC6 | 8        |
+| SMTCc  | Semtech Corporation                         | 0xB2000000000000000000000DcE8Fb127AdA8c4b0 | 8        |
 | SNAPc  | Snap Inc.                                   | 0xb2000000000000000000003F265aB1f74Dd89AC0 | 8        |
 | SNDKc  | Sandisk Corporation                         | 0xb200000000000000000000397293Cb8cda9a10c5 | 8        |
 | SNDXc  | Syndax Pharmaceuticals, Inc.                | 0xB2000000000000000000005B8CEcE4a5F9306bb4 | 8        |
@@ -408,6 +445,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | SPHRc  | Sphere Entertainment Co.                    | 0xb200000000000000000000aBaDF9B1FDb845DB73 | 8        |
 | SRPTc  | Sarepta Therapeutics, Inc.                  | 0xB200000000000000000000964b7F3f335d7e70B5 | 8        |
 | STZc   | Constellation Brands, Inc.                  | 0xB2000000000000000000001AC12227a8aE0Ef3Ac | 8        |
+| SVRAc  | Savara Inc.                                 | 0xb20000000000000000000096a4B561977B9Cf205 | 8        |
 | SWBIc  | Smith & Wesson Brands, Inc.                 | 0xb2000000000000000000003FE90a64263B7F9E74 | 8        |
 | SWKSc  | Skyworks Solutions, Inc.                    | 0xB200000000000000000000d154b5666b2d1e5A02 | 8        |
 | SYMc   | Symbotic Inc.                               | 0xb20000000000000000000047984EcaE84db5fcF9 | 8        |
@@ -437,6 +475,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | UALc   | United Airlines Holdings, Inc.              | 0xb200000000000000000000Cdbf3E786FF34DBE51 | 8        |
 | UBERc  | Uber Technologies, Inc.                     | 0xb200000000000000000000cAE20cb1446462e24c | 8        |
 | Uc     | Unity Software Inc.                         | 0xB200000000000000000000902F48CBa1f39149F7 | 8        |
+| UCTTc  | Ultra Clean Holdings, Inc.                  | 0xB200000000000000000000285Cb300d7e27dA1eE | 8        |
 | UIc    | Ubiquiti Inc.                               | 0xb2000000000000000000003fC6f17C8B775bcA78 | 8        |
 | ULc    | Unilever Plc                                | 0xB200000000000000000000349ef3Aa93a0897476 | 8        |
 | ULTAc  | Ulta Beauty, Inc.                           | 0xb20000000000000000000053d000bAC95662D1e4 | 8        |
@@ -446,10 +485,13 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | UPSTc  | Upstart Holdings, Inc.                      | 0xB2000000000000000000007A8a3Ab2d3b319036D | 8        |
 | USARc  | USA Rare Earth, Inc.                        | 0xB200000000000000000000D80D163781a37A20F6 | 8        |
 | USDEc  | StablecoinX Inc.                            | 0xB2000000000000000000009426B660396eBCf343 | 8        |
+| UTHRc  | United Therapeutics Corporation             | 0xB200000000000000000000eBF10bd33CCB8e1eAd | 8        |
 | VALEc  | Vale S.A.                                   | 0xB20000000000000000000063376b142C0764B489 | 8        |
 | Vc     | Visa Inc.                                   | 0xB20000000000000000000054b11Fd279a4f7D4EF | 8        |
 | VCc    | Visteon Corporation                         | 0xb20000000000000000000030945cB9c538D0B326 | 8        |
 | VERAc  | Vera Therapeutics, Inc.                     | 0xB200000000000000000000Ef7F9A89256Fa06887 | 8        |
+| VICRc  | Vicor Corporation                           | 0xB20000000000000000000062f12d594eC5f0d9dF | 8        |
+| VIRc   | Vir Biotechnology, Inc.                     | 0xb2000000000000000000004092621cfc02e8A521 | 8        |
 | VKTXc  | Viking Therapeutics, Inc.                   | 0xb200000000000000000000979eF4Dd6A001b58b1 | 8        |
 | VOYGc  | Voyager Technologies, Inc.                  | 0xb2000000000000000000004F13a2441D3C82eE54 | 8        |
 | VPGc   | Vishay Precision Group, Inc.                | 0xb20000000000000000000051B531471096C5CAf6 | 8        |
@@ -485,6 +527,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | YETIc  | YETI Holdings, Inc.                         | 0xb200000000000000000000613C15F118DF2b189B | 8        |
 | YOUc   | CLEAR Secure, Inc.                          | 0xb2000000000000000000003cdB2c0F94e4EBf605 | 8        |
 | YUMc   | YUM! Brands, Inc.                           | 0xB2000000000000000000005C8324136dE0f4134a | 8        |
+| ZBIOc  | Zenas BioPharma, Inc.                       | 0xb2000000000000000000006c1C35e679F48aF867 | 8        |
 | ZBRAc  | Zebra Technologies Corporation              | 0xb200000000000000000000e2C4CB0F18B68Cc776 | 8        |
 | ZMc    | Zoom Communications, Inc.                   | 0xB2000000000000000000000E63b7B0b6BC5B9213 | 8        |
 | ZSc    | Zscaler, Inc.                               | 0xB20000000000000000000076A288B15B61Ec78F6 | 8        |
