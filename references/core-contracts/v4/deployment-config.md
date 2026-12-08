@@ -1,14 +1,18 @@
 # Deployment Config
 
-The `DeploymentConfig` struct holds everything you pass to the Clanker v4 factory's `deployToken()` function to launch a token.
+The `DeploymentConfig` struct holds everything that was passed to the Clanker v4 factory's `deployToken()` function to launch a token.
+
+{% hint style="info" %}
+Clanker v4 is closed to new launches. Existing v4 tokens keep trading and claiming fees. The v4 factories are deprecated, so `deployToken()` now reverts with `Deprecated()`. This page is reference only.
+{% endhint %}
 
 ## Token deployment
 
-Tokens are deployed through the permissionless `deployToken()` function on the Clanker factory. All fields must be filled out. Each section below explains its part of the config.
+Tokens were deployed through the `deployToken()` function on the Clanker factory, which was permissionless until v4 closed. All fields had to be filled out. Each section below explains its part of the config.
 
 ```solidity
 /**
-* Deployment function for new Clanker token launches. Callable by anyone.
+* Deployment function for Clanker v4 token launches. Reverts with Deprecated() now that v4 is closed.
 **/
 function deployToken(DeploymentConfig memory deploymentConfig)
         external

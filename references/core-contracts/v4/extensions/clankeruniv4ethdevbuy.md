@@ -2,6 +2,8 @@
 
 The **ClankerUniv4EthDevBuy** extension makes an initial swap of the token at deployment using passed-in ETH.
 
+**Historical:** Clanker v4 is closed to new launches. Existing v4 tokens keep trading and claiming fees.
+
 ## How it works
 
 If the paired token isn't WETH, the extension first swaps the passed-in ETH for the paired token, then swaps the paired token for the deployed token. For non-WETH pairs, the paired token must have a WETH<>PairedToken Uniswap v4 pool.

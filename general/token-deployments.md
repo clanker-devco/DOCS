@@ -48,6 +48,8 @@ The creator manages a v5 token from its Admin page on clanker.world: claim rewar
 
 ## Earlier versions
 
+**December 2026:** Clanker v4 is closed to new launches. Existing v4 tokens keep trading and claiming fees.
+
 Tokens launched on earlier versions keep working on their own contracts.
 
 - [v4 Deployments](token-deployments/v4-deployments.md): an LP fee instead of a tax, with extensions and MEV protection at launch.
