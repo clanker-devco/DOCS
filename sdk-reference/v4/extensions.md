@@ -84,7 +84,7 @@ function buyIntoPresaleWithProof(data): ClankerResult<{
 }>;
 ```
 
-Defined in: [src/v4/extensions/presale.ts:655](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L655)
+Defined in: [src/v4/extensions/presale.ts:660](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L660)
 
 Buy into a presale with allowlist proof
 
@@ -166,7 +166,7 @@ function claimEth(data): ClankerResult<{
 }>;
 ```
 
-Defined in: [src/v4/extensions/presale.ts:343](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L343)
+Defined in: [src/v4/extensions/presale.ts:348](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L348)
 
 Claim ETH from a successful presale
 
@@ -204,7 +204,7 @@ function claimTokens(data): ClankerResult<{
 }>;
 ```
 
-Defined in: [src/v4/extensions/presale.ts:280](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L280)
+Defined in: [src/v4/extensions/presale.ts:285](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L285)
 
 Claim tokens from a presale
 
@@ -281,11 +281,16 @@ function endPresale(data): ClankerResult<{
 }>;
 ```
 
-Defined in: [src/v4/extensions/presale.ts:232](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L232)
+Defined in: [src/v4/extensions/presale.ts:237](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L237)
 
 End a presale and deploy the token
 
-A presale can be ended in three scenarios:
+Clanker v4 is closed to new launches. The v4 factory reverts with `Deprecated()`, so any
+call that would deploy the token reverts. Three days after the presale's end time, this
+call marks the presale failed instead of deploying, and buyers withdraw their ETH with
+`withdrawFromPresale`.
+
+Before v4 closed, a presale could be ended in three scenarios:
 1. Maximum ETH goal is reached (anyone can call)
 2. Minimum ETH goal is reached AND duration has expired (anyone can call)
 3. Minimum ETH goal is reached AND presale owner wants to end early (only presale owner can call)
@@ -408,7 +413,7 @@ All proofs and their associated entries for claiming.
 function getAllowlistAddress(chainId): `0x${string}` | undefined;
 ```
 
-Defined in: [src/v4/extensions/presale.ts:584](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L584)
+Defined in: [src/v4/extensions/presale.ts:589](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L589)
 
 Get the allowlist contract address for a specific chain
 
@@ -432,7 +437,7 @@ The allowlist contract address, or undefined if not available
 function getAmountAvailableToClaim(data): Promise<bigint>;
 ```
 
-Defined in: [src/v4/extensions/presale.ts:490](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L490)
+Defined in: [src/v4/extensions/presale.ts:495](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L495)
 
 Get the amount available for a user to claim from a presale
 
@@ -455,7 +460,7 @@ Amount available to claim
 
 ### getBuyIntoPresaleTransaction()
 
-[View full generated declaration (1,727 lines)](https://raw.githubusercontent.com/clanker-devco/DOCS/refs/heads/main/mintlify/assets/sdk-types/a0b4869e2dcf4159268930b0fdc4d1ad99c6896e461b8130e99bca86b43761af.txt)
+[View full generated declaration (1,731 lines)](https://raw.githubusercontent.com/clanker-devco/DOCS/refs/heads/main/mintlify/assets/sdk-types/3e8902676cb487810a4937b8a078f270f3666d25d5510beffbc4d651739f786c.txt)
 
 Defined in: [src/v4/extensions/presale.ts:133](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L133)
 
@@ -2084,6 +2089,10 @@ Get a transaction to buy into a presale
   `type`: `"error"`;
 \}, \{
   `inputs`: readonly \[\];
+  `name`: `"Deprecated"`;
+  `type`: `"error"`;
+\}, \{
+  `inputs`: readonly \[\];
   `name`: `"EthTransferFailed"`;
   `type`: `"error"`;
 \}, \{
@@ -2206,9 +2215,9 @@ Transaction configuration for buying into a presale
 
 ### getBuyIntoPresaleWithProofTransaction()
 
-[View full generated declaration (1,727 lines)](https://raw.githubusercontent.com/clanker-devco/DOCS/refs/heads/main/mintlify/assets/sdk-types/e4150f400f998b41a5a2eb40c3d9719db94986f1e2a0fb8cdfccfc1d550a46e3.txt)
+[View full generated declaration (1,731 lines)](https://raw.githubusercontent.com/clanker-devco/DOCS/refs/heads/main/mintlify/assets/sdk-types/f938a6c387bb0b4b6c76927437a5858a302f24fa7b457fbc96f58ce40677f9b0.txt)
 
-Defined in: [src/v4/extensions/presale.ts:601](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L601)
+Defined in: [src/v4/extensions/presale.ts:606](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L606)
 
 Get a transaction to buy into a presale with allowlist proof
 
@@ -3839,6 +3848,10 @@ The proof must contain your allowlist proof data (merkle proof + allowed amount)
   `type`: `"error"`;
 \}, \{
   `inputs`: readonly \[\];
+  `name`: `"Deprecated"`;
+  `type`: `"error"`;
+\}, \{
+  `inputs`: readonly \[\];
   `name`: `"EthTransferFailed"`;
   `type`: `"error"`;
 \}, \{
@@ -4392,9 +4405,9 @@ Arguments that can be used with a viem transaction.
 
 ### getClaimEthTransaction()
 
-[View full generated declaration (1,727 lines)](https://raw.githubusercontent.com/clanker-devco/DOCS/refs/heads/main/mintlify/assets/sdk-types/63b1d64cda8044789a484e3e017a17349bc9ba20cada25e46763d13aace9cb05.txt)
+[View full generated declaration (1,731 lines)](https://raw.githubusercontent.com/clanker-devco/DOCS/refs/heads/main/mintlify/assets/sdk-types/410c7f1855de3f861cd6bba1594550842adc53501817690ef18b310f05d4c083.txt)
 
-Defined in: [src/v4/extensions/presale.ts:305](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L305)
+Defined in: [src/v4/extensions/presale.ts:310](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L310)
 
 Get a transaction to claim ETH from a successful presale (for presale owners)
 
@@ -6026,6 +6039,10 @@ to the recipient.
   `type`: `"error"`;
 \}, \{
   `inputs`: readonly \[\];
+  `name`: `"Deprecated"`;
+  `type`: `"error"`;
+\}, \{
+  `inputs`: readonly \[\];
   `name`: `"EthTransferFailed"`;
   `type`: `"error"`;
 \}, \{
@@ -6148,9 +6165,9 @@ Transaction configuration for claiming ETH
 
 ### getClaimTokensTransaction()
 
-[View full generated declaration (1,727 lines)](https://raw.githubusercontent.com/clanker-devco/DOCS/refs/heads/main/mintlify/assets/sdk-types/a6cfe6af7d5e21499d743e80f1b2b209dda0dbbccdbf9eb77c3ac7e8a83b8cd2.txt)
+[View full generated declaration (1,731 lines)](https://raw.githubusercontent.com/clanker-devco/DOCS/refs/heads/main/mintlify/assets/sdk-types/34fd1bf817097a9985143e4c7c0af380692cc31767c8805058e76ef210c08f45.txt)
 
-Defined in: [src/v4/extensions/presale.ts:252](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L252)
+Defined in: [src/v4/extensions/presale.ts:257](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L257)
 
 Get a transaction to claim tokens from a presale
 
@@ -7776,6 +7793,10 @@ Get a transaction to claim tokens from a presale
   `type`: `"error"`;
 \}, \{
   `inputs`: readonly \[\];
+  `name`: `"Deprecated"`;
+  `type`: `"error"`;
+\}, \{
+  `inputs`: readonly \[\];
   `name`: `"EthTransferFailed"`;
   `type`: `"error"`;
 \}, \{
@@ -7898,7 +7919,7 @@ Transaction configuration for claiming tokens
 
 ### getEndPresaleTransaction()
 
-[View full generated declaration (1,727 lines)](https://raw.githubusercontent.com/clanker-devco/DOCS/refs/heads/main/mintlify/assets/sdk-types/fc23ac90439a635718d691f3a53842b33a4a647009f252a29bc852b594ad2398.txt)
+[View full generated declaration (1,731 lines)](https://raw.githubusercontent.com/clanker-devco/DOCS/refs/heads/main/mintlify/assets/sdk-types/d6f89734a493aaae1e329229a13ff4002b9466847a0ca5a17b1c8063e77c7553.txt)
 
 Defined in: [src/v4/extensions/presale.ts:191](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L191)
 
@@ -9532,6 +9553,10 @@ A presale can be ended in three scenarios:
   `type`: `"error"`;
 \}, \{
   `inputs`: readonly \[\];
+  `name`: `"Deprecated"`;
+  `type`: `"error"`;
+\}, \{
+  `inputs`: readonly \[\];
   `name`: `"EthTransferFailed"`;
   `type`: `"error"`;
 \}, \{
@@ -9714,7 +9739,7 @@ function getPresale(data): Promise<{
 }>;
 ```
 
-Defined in: [src/v4/extensions/presale.ts:363](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L363)
+Defined in: [src/v4/extensions/presale.ts:368](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L368)
 
 Get presale information
 
@@ -9796,7 +9821,7 @@ Presale data
 function getPresaleBuys(data): Promise<bigint>;
 ```
 
-Defined in: [src/v4/extensions/presale.ts:422](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L422)
+Defined in: [src/v4/extensions/presale.ts:427](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L427)
 
 Get the amount of ETH a user has contributed to a presale
 
@@ -9823,7 +9848,7 @@ Amount of ETH contributed
 function getPresaleClaimed(data): Promise<bigint>;
 ```
 
-Defined in: [src/v4/extensions/presale.ts:456](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L456)
+Defined in: [src/v4/extensions/presale.ts:461](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L461)
 
 Get the amount of tokens a user has claimed from a presale
 
@@ -9888,7 +9913,7 @@ function getPresaleState(data): Promise<readonly [number, {
 }, `0x${string}`, `0x${string}`, bigint, bigint, bigint, `0x${string}`, bigint, bigint, boolean, boolean, bigint, bigint, bigint, bigint, bigint]>;
 ```
 
-Defined in: [src/v4/extensions/presale.ts:392](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L392)
+Defined in: [src/v4/extensions/presale.ts:397](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L397)
 
 Get presale state (same as getPresale but different function name in contract)
 
@@ -10659,7 +10684,7 @@ Transaction configuration
 
 ### ~~getStartPresaleTransaction()~~
 
-[View full generated declaration (1,619 lines)](https://raw.githubusercontent.com/clanker-devco/DOCS/refs/heads/main/mintlify/assets/sdk-types/f597ceba4b39d35242755caeb8b91725db5d8a827188240c1eb1e4b3bcc1d9ad.txt)
+[View full generated declaration (1,623 lines)](https://raw.githubusercontent.com/clanker-devco/DOCS/refs/heads/main/mintlify/assets/sdk-types/9d83d757d5165ebeacbd86ed7c83c1f1d122f165cc76683ae264edb79b7c78fd.txt)
 
 Defined in: [src/v4/extensions/presale.ts:63](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L63)
 
@@ -12245,6 +12270,10 @@ Get a transaction to start a presale
   `type`: `"error"`;
 \}, \{
   `inputs`: readonly \[\];
+  `name`: `"Deprecated"`;
+  `type`: `"error"`;
+\}, \{
+  `inputs`: readonly \[\];
   `name`: `"EthTransferFailed"`;
   `type`: `"error"`;
 \}, \{
@@ -12372,9 +12401,9 @@ presales keep working with the other presale functions.
 
 ### getWithdrawFromPresaleTransaction()
 
-[View full generated declaration (1,727 lines)](https://raw.githubusercontent.com/clanker-devco/DOCS/refs/heads/main/mintlify/assets/sdk-types/621c89fcf751ea8499b59d198503df162cb5e9dd12eefd800ff50a9cb382f51c.txt)
+[View full generated declaration (1,731 lines)](https://raw.githubusercontent.com/clanker-devco/DOCS/refs/heads/main/mintlify/assets/sdk-types/c1c88c42661f2b52da6b89e81854a4642af26a2be6b874a906652a2113a742c8.txt)
 
-Defined in: [src/v4/extensions/presale.ts:525](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L525)
+Defined in: [src/v4/extensions/presale.ts:530](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L530)
 
 Get a transaction to withdraw from a presale
 
@@ -14002,6 +14031,10 @@ Get a transaction to withdraw from a presale
   `type`: `"error"`;
 \}, \{
   `inputs`: readonly \[\];
+  `name`: `"Deprecated"`;
+  `type`: `"error"`;
+\}, \{
+  `inputs`: readonly \[\];
   `name`: `"EthTransferFailed"`;
   `type`: `"error"`;
 \}, \{
@@ -14412,7 +14445,7 @@ function withdrawFromPresale(data): ClankerResult<{
 }>;
 ```
 
-Defined in: [src/v4/extensions/presale.ts:559](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L559)
+Defined in: [src/v4/extensions/presale.ts:564](https://github.com/clanker-devco/clanker-sdk/blob/main/src/v4/extensions/presale.ts#L564)
 
 Withdraw ETH from an active presale
 
