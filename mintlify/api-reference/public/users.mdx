@@ -175,6 +175,30 @@ A wallet's primary name: its Basename (primary name on Base) first, then its Eth
 
 ---
 
+<a id="get-apiwalletnames"></a>
+
+### GET `/api/wallet/names`
+
+The primary names of up to 50 wallets in one request, by the same rules as /api/wallet/&#123;address&#125;/name.
+
+**Authentication:** Public
+
+**Query Parameters**
+
+| Parameter | Type | Required | Default | Description |
+|-----------|------|----------|---------|-------------|
+| `addresses` | `string` | Yes | — | Comma-separated wallet addresses (1 to 50). |
+
+**Response:** `names` maps each lowercase address to its name, or null when the wallet has none or the lookup timed out.
+
+```json
+{ "names": { "0xda4fd867c1804e6a5e27ed52a282c3814ce97064": "jesse.base.eth" } }
+```
+
+> Cached for 10 minutes at the edge. Rate limited per IP: each address counts, 300 a minute. Over a limit: 429 with `Retry-After` (seconds) and `{ "error", "code": "rate_limited", "retryAfter" }`.
+
+---
+
 <a id="get-apiwalletaddresscreator-fees"></a>
 
 ### GET `/api/wallet/{address}/creator-fees`
