@@ -40,6 +40,7 @@
           "general/unclaimed-rewards-balance",
           "general/holder-dividends",
           "general/token-burns",
+          "general/airdrops",
           "general/managing-a-token"
         ]
       },
