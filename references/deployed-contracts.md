@@ -33,6 +33,9 @@ Deployed on October 31, 2026. First block: 53,331,367.
 | Launch Buy Adapter      | 0xb1C24BF5dD08f8EEB948f6911ab253B482Ede544 |
 | Token Deployer          | 0xc25FfE6374EdcCb5bFCcA3b9684046a426AbCE6A |
 | Dividend Implementation | 0x4C9C5D7Eb2D8092903262b15B720DFCc8d07E78f |
+| Airdrop                 | 0x6389A2a5FdC852045eE3eeb1Bf58077F09DCA674 |
+
+The Airdrop contract was deployed on December 2, 2026. First block: 65,154,706. See [Airdrops](../general/airdrops.md).
 
 </details>
 

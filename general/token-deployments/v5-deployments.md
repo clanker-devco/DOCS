@@ -116,7 +116,7 @@ With `dryRun: true`, nothing is deployed. The response gives `"message": "Dryrun
 | `rewards[].allocation`   | Percent of the creator rewards for this recipient.                                                                                                     |
 | `rewards[].rewardsToken` | Leave unset or use `"Paired"`. v5 rewards are paid in the pair token.                                                                                  |
 
-The route does not accept v4 fields (`fees`, other `pool` settings, `vault`, `airdrop`, `poolExtension` or `devBuy`). A request that includes them returns a 400 error that lists them.
+The route does not accept v4 fields (`fees`, other `pool` settings, `vault`, `airdrop`, `poolExtension` or `devBuy`). A request that includes them returns a 400 error that lists them. To airdrop a v5 token on Base, create the airdrop after launch. See [Airdrops](../airdrops.md).
 
 ## Launch policy
 
