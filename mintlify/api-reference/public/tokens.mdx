@@ -108,7 +108,7 @@ USD OHLCV candles for one token in a pool. The response is this app’s chart co
 }
 ```
 
-> Closed non-empty ranges use s-maxage=600. The forming candle and empty results use s-maxage=15. A missing Codex key or upstream failure returns 503 and is not cached. An unrecognized pool returns an empty list for 15 seconds.
+> Only Clanker tokens are answered; unknown tokens return 404 (not cached). Rate limited per IP. Closed non-empty ranges use s-maxage=600. The forming candle and empty results use s-maxage=15. A missing Codex key or upstream failure returns 503 and is not cached. An unrecognized pool returns an empty list for 15 seconds.
 
 ---
 
@@ -365,6 +365,8 @@ Returns the tokens a wallet deployed through the v2, v3 and v3.1 factories on Ba
 }
 ```
 
+> The on-chain lists of the v2, v3 and v3.1 factories are kept for 24 hours for each wallet: these factories take no new launches. The database search runs on each request.
+
 ---
 
 <a id="get-apitokensfetch-by-pool-address"></a>
@@ -516,6 +518,6 @@ The creator announcements of a V5 token, newest first, from the V5 announcement 
 }
 ```
 
-> Cached for 1 minute. A 502 means the registry logs could not be read: the read stops after 22 seconds, and a history of more than 2,000 log ranges (about 15 months on Base) is not read. The server keeps a failed read for up to 1 minute (a too-long history for hours), so retry after the Retry-After time. Rate limited per IP. Over a limit: 429 with `Retry-After` (seconds) and `{ "error", "code": "rate_limited", "retryAfter" }`.
+> The CDN caches an answer for 1 minute. The posts come from clanker-analytics and the newest blocks of the chain; that list is kept on the server for 1 minute. Before analytics has the history of the registry, or when it is down, the posts are read from the chain and that list is kept for 9 minutes. A 502 means the registry logs could not be read: the read stops after 22 seconds, and a history of more than 2,000 log ranges (about 46 days on Base) is not read from the chain. The server keeps a failed read for up to 1 minute (a too-long history for 5 minutes), so retry after the Retry-After time. Rate limited per IP. Over a limit: 429 with `Retry-After` (seconds) and `{ "error", "code": "rate_limited", "retryAfter" }`.
 
 ---

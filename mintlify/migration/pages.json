@@ -5,7 +5,7 @@
     "source": "README.md",
     "route": "index",
     "oldPath": "readme",
-    "sourceSha256": "094d2244a5a5ea5bcd4ee3c41df635bd259b79d0d556962bd2de5005b7989ffa"
+    "sourceSha256": "ba67d331c82ba343146152505b751f9f8bd816a24ed6f5a83fadbd72879d02fc"
   },
   {
     "indent": 1,
@@ -46,7 +46,7 @@
     "source": "general/token-deployments/v5-deployments.md",
     "route": "general/token-deployments/v5-deployments",
     "oldPath": "general/token-deployments/v5-deployments",
-    "sourceSha256": "9828a1d2574260902928f52d6ee708d7be3d1c1ec3ecc5e13fe82ab80a13134c",
+    "sourceSha256": "ee46b53f08230a105cacb8c331fae2dd8b852cfdfa038e33be5c19a7fe79eaa7",
     "sidebarTitle": "API"
   },
   {
@@ -119,11 +119,19 @@
   },
   {
     "indent": 0,
+    "title": "Airdrops",
+    "source": "general/airdrops.md",
+    "route": "general/airdrops",
+    "oldPath": "general/airdrops",
+    "sourceSha256": "264263bd9fd44ce16f7333179e14a019124cefa1d074f4ec849318a7815cc836"
+  },
+  {
+    "indent": 0,
     "title": "Managing a Token",
     "source": "general/managing-a-token.md",
     "route": "general/managing-a-token",
     "oldPath": "general/managing-a-token",
-    "sourceSha256": "2ada069e542b0b8a071ecc25ff5408c3407d2e045f00d624b19839511748065d"
+    "sourceSha256": "8be6b7cee88dd84cd36d953035e118923414839dda3c745d5425be56bcbe7da1"
   },
   {
     "indent": 0,
@@ -336,7 +344,7 @@
     "source": "references/core-contracts/v5.md",
     "route": "references/core-contracts/v5",
     "oldPath": "references/core-contracts/v5",
-    "sourceSha256": "5824fd52b1a17617b8202e3515a7d60eed8c599fba9235bb94fbcf817d4525ed",
+    "sourceSha256": "c98d8b269206bc5fc3437a05abfdb80cfd1660adc87e8ea50b31ffc3bbe93d21",
     "sidebarTitle": "v5"
   },
   {
@@ -619,7 +627,7 @@
     "source": "references/deployed-contracts.md",
     "route": "references/deployed-contracts",
     "oldPath": "references/deployed-contracts",
-    "sourceSha256": "d3b41fb492e6330e5e6cbce2af692f4d8d65f7f7706394b540f61386408a6a49"
+    "sourceSha256": "44dbda729e0a90358029a30d3742c81eceed14de51e0c65236a8f8a1f30e7b79"
   },
   {
     "indent": 0,

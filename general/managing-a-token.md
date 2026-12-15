@@ -21,6 +21,8 @@ On a v5 token, admin power belongs to the **current creator**. Each reward recip
 | **Update Token Image**, **Update Metadata**, **Rename Token** | The current creator                                              |
 | **Confirm token**                                             | The current creator                                              |
 | **Post Announcement**                                         | The current creator                                              |
+| **Create airdrop**                                            | The current creator                                              |
+| **Cancel airdrop** in the **Airdrops** card                   | The wallet that funded the airdrop                               |
 | **Bulk Distribute**                                           | Any wallet that holds the token                                  |
 
 ### Claim rewards
@@ -60,6 +62,10 @@ The **Confirm token** card records on chain that the current creator confirms th
 ### Post announcements
 
 The **Post Announcement** card posts a short update, with an optional link, to the token page. Announcements are stored on chain in the Announcement Registry and can't be edited or deleted. Holders see them in the **Announcements** card on the token page.
+
+### Create an airdrop
+
+The **Create airdrop** card deposits the token for a list of up to 20,000 wallets from a CSV file. Each wallet claims its amount on the token page. Claims can start after a lockup, and the tokens can unlock over a vesting period. See [Airdrops](airdrops.md).
 
 ### Bulk distribute
 

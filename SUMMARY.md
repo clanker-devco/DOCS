@@ -15,6 +15,7 @@
 * [Unclaimed Rewards Balance](general/unclaimed-rewards-balance.md)
 * [Holder Dividends](general/holder-dividends.md)
 * [Token Burns](general/token-burns.md)
+* [Airdrops](general/airdrops.md)
 * [Managing a Token](general/managing-a-token.md)
 
 ## Safety

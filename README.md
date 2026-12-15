@@ -27,6 +27,7 @@ After launch:
 - [Unclaimed Rewards Balance](general/unclaimed-rewards-balance.md): how to check what you can claim.
 - [Holder Dividends](general/holder-dividends.md): how v5 holders earn and claim dividends.
 - [Token Burns](general/token-burns.md): how a v5 token burns part of its tax.
+- [Airdrops](general/airdrops.md): how a v5 creator airdrops the token to a list of wallets.
 - [Managing a Token](general/managing-a-token.md): metadata, reward recipients and admins after launch.
 
 ## API Reference
