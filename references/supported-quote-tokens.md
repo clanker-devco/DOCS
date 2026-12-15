@@ -10,7 +10,7 @@ The lists below were read from each factory with `quoteConfig(address)`, which r
 
 | Chain | Native and stablecoin pairs | Crypto pairs | Stock tokens |
 | --- | --- | --- | --- |
-| [Base](#base-8453) | ETH, USDC | 17 | 501 |
+| [Base](#base-8453) | ETH, USDC | 17 | 511 |
 | [BNB Chain](#bnb-chain-56) | BNB, USDC | — | 21 |
 | [Monad](#monad-143) | MON, USDC | 1 | 10 |
 | [Robinhood Chain](#robinhood-chain-4663) | ETH, USDG | — | 194 |
@@ -46,7 +46,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 
 <details>
 
-<summary>501 stock tokens</summary>
+<summary>511 stock tokens</summary>
 
 | Symbol | Name                                        | Address                                    | Decimals |
 | ------ | ------------------------------------------- | ------------------------------------------ | -------- |
@@ -90,6 +90,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | ARDXc  | Ardelyx, Inc.                               | 0xb200000000000000000000e649C3975Da76D336D | 8        |
 | ARMc   | Arm Holdings plc                            | 0xB20000000000000000000026215D755356E5043f | 8        |
 | ARQTc  | Arcutis Biotherapeutics, Inc.               | 0xB2000000000000000000009a939D1e9e1b909251 | 8        |
+| ARTYc  | iShares Future AI & Tech ETF                | 0xB200000000000000000000568E6b6a8096AA847C | 8        |
 | ASSTc  | Strive, Inc.                                | 0xb2000000000000000000002Cd78D7C981e97c330 | 8        |
 | ASTSc  | AST SpaceMobile, Inc.                       | 0xB200000000000000000000B1a29cF17A1819288a | 8        |
 | AURc   | Aurora Innovation, Inc.                     | 0xb200000000000000000000cF62D7125cC77D2F96 | 8        |
@@ -248,8 +249,12 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | HUBSc  | HubSpot, Inc.                               | 0xB2000000000000000000002505CADf02C8a515ED | 8        |
 | HUTc   | Hut 8 Corp.                                 | 0xb2000000000000000000006Ee1C139a723872e09 | 8        |
 | HYMCc  | Hycroft Mining Holding Corporation          | 0xb200000000000000000000fbC17101E786511A5E | 8        |
+| IAUc   | iShares Gold Trust                          | 0xb200000000000000000000363B5EC76C4EdDD308 | 8        |
+| IBITc  | iShares Bitcoin Trust ETF                   | 0xb20000000000000000000048BE148e888f416CB7 | 8        |
 | IBMc   | International Business Machines Corporation | 0xb2000000000000000000009DB9ea88c3583B1EC8 | 8        |
 | IBRXc  | ImmunityBio, Inc.                           | 0xB20000000000000000000077D13D6c79B6C11c5A | 8        |
+| IEFAc  | iShares Core MSCI EAFE ETF                  | 0xB2000000000000000000001462E04dD600c172fE | 8        |
+| IEMGc  | iShares Core MSCI Emerging Markets ETF      | 0xB200000000000000000000E8b282538c6CdEBdD7 | 8        |
 | ILMNc  | Illumina, Inc.                              | 0xB2000000000000000000003D1693A46B844F5e56 | 8        |
 | IMMXc  | Immix Biopharma, Inc.                       | 0xB2000000000000000000002dD78499a8d966BedE | 8        |
 | INBXc  | Inhibrx Biosciences, Inc.                   | 0xb2000000000000000000000EE7e0F15C17cfeaA7 | 8        |
@@ -264,10 +269,12 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | IONSc  | Ionis Pharmaceuticals, Inc.                 | 0xB2000000000000000000001997390508A5617d47 | 8        |
 | IOTc   | Samsara Inc.                                | 0xB200000000000000000000828945c9970fe196b3 | 8        |
 | IPGPc  | IPG Photonics Corporation                   | 0xB200000000000000000000bD3B33215F594C3864 | 8        |
+| IQQc   | iShares Nasdaq 100 ETF                      | 0xB20000000000000000000054E32549296d805CB2 | 8        |
 | IRONc  | Disc Medicine, Inc.                         | 0xb200000000000000000000bfeaBea0524c94AF03 | 8        |
 | IRWDc  | Ironwood Pharmaceuticals, Inc.              | 0xb2000000000000000000007B4Cae7584CdAE2eE9 | 8        |
 | ISRGc  | Intuitive Surgical, Inc.                    | 0xB2000000000000000000002F7Bd112b645574214 | 8        |
 | ITc    | Gartner, Inc.                               | 0xB20000000000000000000042CBbae483635C3774 | 8        |
+| IVVc   | iShares Core S&P 500 ETF                    | 0xb200000000000000000000EdD89A22DAA6Fc7810 | 8        |
 | JACKc  | Jack in the Box Inc.                        | 0xb200000000000000000000B44f193b3fFdF17037 | 8        |
 | JBLUc  | JetBlue Airways Corporation                 | 0xB20000000000000000000064832d0d2d38E2F4fc | 8        |
 | JNJc   | Johnson & Johnson                           | 0xb20000000000000000000090658e3f9b29E2f5C2 | 8        |
@@ -433,6 +440,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | SEZLc  | Sezzle Inc.                                 | 0xb2000000000000000000000C1F8aCD3c4496a762 | 8        |
 | SGc    | Sweetgreen, Inc.                            | 0xB200000000000000000000b57f99Acec3A7490D0 | 8        |
 | SGMTc  | Sagimet Biosciences Inc.                    | 0xb200000000000000000000159dec51624452ddAe | 8        |
+| SGOVc  | iShares 0-3 Month Treasury Bond ETF         | 0xb2000000000000000000007f82332A8339284597 | 8        |
 | SHAKc  | Shake Shack Inc.                            | 0xb2000000000000000000005C16DD6f675BF8Ceb7 | 8        |
 | SHAZc  | SharonAI Holdings Inc.                      | 0xB2000000000000000000000D9947c759429e7fE5 | 8        |
 | SIDUc  | Sidus Space, Inc.                           | 0xb2000000000000000000002B9AC07a0544688079 | 8        |
@@ -440,6 +448,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | SKYDc  | Skydance Corporation                        | 0xB200000000000000000000a21B5ae62fEA392B73 | 8        |
 | SLDPc  | Solid Power, Inc.                           | 0xb200000000000000000000dF3EB2AF7316B29122 | 8        |
 | SLSc   | SELLAS Life Sciences Group, Inc.            | 0xB2000000000000000000000C431e2a7c0CE7Ea31 | 8        |
+| SLVc   | iShares Silver Trust                        | 0xb2000000000000000000007A1715f7C6CBa6A3d9 | 8        |
 | SMc    | SM Energy Company                           | 0xb200000000000000000000DD40740E9c445E211b | 8        |
 | SMCIc  | Super Micro Computer, Inc.                  | 0xB20000000000000000000065F11d53A1e442bB84 | 8        |
 | SMMTc  | Summit Therapeutics Inc.                    | 0xb200000000000000000000Bd5C201c8b3030EfC2 | 8        |
@@ -455,6 +464,7 @@ Two Base pairs use the symbol VVV: the Venice Token crypto pair above, and the V
 | SOFIc  | SoFi Technologies, Inc.                     | 0xB2000000000000000000003eF37a7c863DC1482A | 8        |
 | SONYc  | Sony Group Corporation                      | 0xb200000000000000000000a26326a922FFA87f6C | 8        |
 | SOUNc  | SoundHound AI, Inc.                         | 0xB2000000000000000000002137743D4a01Fe4e88 | 8        |
+| SOXXc  | iShares Semiconductor ETF                   | 0xb200000000000000000000eFd976D1442314Ec82 | 8        |
 | SPBc   | Spectrum Brands Holdings, Inc.              | 0xb200000000000000000000Ec3cD781ACaD151fDC | 8        |
 | SPCEc  | Virgin Galactic Holdings, Inc.              | 0xb200000000000000000000d65c9253b025Af8C56 | 8        |
 | SPCXc  | Space Exploration Technologies Corp.        | 0xb2000000000000000000007b9fcbd005511aCBd5 | 8        |
