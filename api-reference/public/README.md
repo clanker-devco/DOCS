@@ -61,6 +61,9 @@ These endpoints are publicly accessible and require no authentication.
 
 ### Airdrops
 
+- `POST /api/tax-airdrops/lists` — Sends the wallet list of a V5 creator airdrop. Before the create transaction confirms, the server queues the list and saves it once the chain holds the airdrop. After the create, the server saves it at once. A list is saved only when the chain holds a creator airdrop with the same ID, token and Merkle root. A repeated send of the same list succeeds. Limits: 30 sends per IP address per hour (429), and 1,000,000 wallets a day for the whole site for saved lists and for queued lists. The saved lists of one funding wallet can use at most 100,000 of those wallets a day. Past the queued cap the answer is `not_queued` and the list is not queued; past a saved cap the list is queued for the next UTC day.
+- `GET /api/tax-airdrops/allocations` — Returns the saved wallet list of a V5 creator airdrop. The server saves a list only after the chain holds its root, so the list never changes. Clients build the claim proof from it and must check its root against the chain.
+- `GET /api/tax-airdrops/wallet` — Returns the saved V5 creator airdrop lists of one token that hold one wallet, newest first, at most 100.
 - `GET /api/airdrops` — Returns airdrop claim amounts for a claimer on a given token.
 - `POST /api/airdrops` — Saves an airdrop Merkle tree for a token. The tree must hash to merkleRoot, and merkleRoot must equal the token's airdrop root.
 - `GET /api/airdrops/allocations` — Returns all allocations for an airdrop.

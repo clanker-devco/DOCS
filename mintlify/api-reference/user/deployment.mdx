@@ -56,3 +56,27 @@ Pins a token image to IPFS for the deploy form and the token metadata editor.
 > Requires Farcaster or Privy authentication. 50 uploads per person per UTC day and 30 per IP address per hour (429 over either; the daily one waits until the next UTC day). A 503 (`code` `limits_unavailable`) means the daily count could not be checked. Answers 400 for a body that is not multipart form data, no file or an unsupported image, and 413 for a file over 4 MB. Over a limit: 429 with `Retry-After` (seconds) and `{ "error", "code": "rate_limited", "retryAfter" }`.
 
 ---
+
+<a id="post-apix-wallet"></a>
+
+### POST `/api/x-wallet`
+
+The Clanker wallet of an X account, for a reward or creator role on a site form: the wallet Clanker made for the account, made now when the account has none. A wallet the person linked themselves is never returned.
+
+**Authentication:** User Auth (Farcaster / Privy)
+
+**Body Parameters**
+
+| Parameter | Type | Required | Default | Description |
+|-----------|------|----------|---------|-------------|
+| `handle` | `string` | Yes | — | The X handle, with or without the @. |
+
+**Response:** The wallet address, and the X handle, name, join date and follower count.
+
+```json
+{ "address": "0x...", "username": "name", "name": "Name", "createdAt": "2021-03-04T05:06:07.000Z", "followers": 1200 }
+```
+
+> Requires Farcaster or Privy authentication. 15 lookups and 5 new wallets per sign-in per UTC day, 1,000 lookups and 500 new wallets per UTC day in total, and 10 requests per IP address per minute. Answers 400 for a bad handle or a bot account, 404 when X has no such account, X suspended it or does not show it, or it has no Clanker-made wallet (only a wallet the person linked), and 502 when X or Privy cannot be read or the wallet cannot be made. A retry is safe: it finds a wallet that an earlier request made. Each try counts against the lookup cap, except a try that X did not answer (an X rate limit does count); a make that fails or makes no wallet does not count. A 503 (`code` `limits_unavailable`) means a daily count could not be checked. Over a limit: 429 with `Retry-After` (seconds) and `{ "error", "code": "rate_limited", "retryAfter" }`.
+
+---
