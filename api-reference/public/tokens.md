@@ -137,7 +137,7 @@ Buy and sell marks for the token chart. Dev wallets are resolved on the server. 
 
 ### GET `/api/tokens/{address}/market`
 
-A token's market numbers and holder count from its pool_market_data row, mapped as the token lists map them. The token page header polls it every 60 seconds.
+A token's market numbers and holder count from its pool_market_data row, mapped as the token lists map them. With the price-now switch on, a token with no trade since its pair token moved shows its last trade price and cap times that move, when its last trade is over an hour old, the market-data job has a price base for the pool, and a pair token price from the last 15 minutes; else the stored values. The token page header polls it every 60 seconds.
 
 **Authentication:** Public
 
