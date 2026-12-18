@@ -16,7 +16,7 @@ Sends the wallet list of a V5 creator airdrop. Before the create transaction con
 
 | Parameter | Type | Required | Default | Description |
 |-----------|------|----------|---------|-------------|
-| `chainId` | `number` | Yes | — | Chain ID. Only Base has an airdrop contract. |
+| `chainId` | `number` | Yes | — | Chain ID. Only Base and Robinhood Chain have an airdrop contract. |
 | `airdropContract` | `address` | No | — | Configured TaxAirdrop address. The server derives it when absent. |
 | `tokenAddress` | `address` | Yes | — | Token address. |
 | `airdropId` | `string` | Yes | — | 32-byte airdrop ID. |
@@ -45,7 +45,7 @@ Returns the saved wallet list of a V5 creator airdrop. The server saves a list o
 
 | Parameter | Type | Required | Default | Description |
 |-----------|------|----------|---------|-------------|
-| `chainId` | `number` | Yes | — | Chain ID. Only Base has an airdrop contract. |
+| `chainId` | `number` | Yes | — | Chain ID. Only Base and Robinhood Chain have an airdrop contract. |
 | `tokenAddress` | `address` | Yes | — | Token address, in lowercase. |
 | `airdropContract` | `address` | Yes | — | Configured TaxAirdrop address, in lowercase. |
 | `airdropId` | `string` | Yes | — | 32-byte airdrop ID, in lowercase. |
@@ -73,7 +73,7 @@ Returns the saved V5 creator airdrop lists of one token that hold one wallet, ne
 
 | Parameter | Type | Required | Default | Description |
 |-----------|------|----------|---------|-------------|
-| `chainId` | `number` | Yes | — | Chain ID. Only Base has an airdrop contract. |
+| `chainId` | `number` | Yes | — | Chain ID. Only Base and Robinhood Chain have an airdrop contract. |
 | `tokenAddress` | `address` | Yes | — | Token address, in lowercase. |
 | `airdropContract` | `address` | Yes | — | Configured TaxAirdrop address, in lowercase. |
 | `wallet` | `address` | Yes | — | Wallet address, in lowercase. |
