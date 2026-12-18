@@ -12,7 +12,7 @@ Search and list Clanker tokens with filters, sorting, and cursor-based paginatio
 
 | Parameter | Type | Required | Default | Description |
 |-----------|------|----------|---------|-------------|
-| `q` | `string` | No | — | Search query (max 100 chars). A token address, pool address or v4 pool id returns that token. A wallet address that is no token or pool returns the launches sent from that wallet, and the tokens it manages by the Verified rule of the Managed tab of its profile (for example a bot or partner launch that made it the admin). It also returns the tokens that the first Farcaster bot launched in November 2024 for the person whose profile wallet this is: the list of the creator page of the wallet. `@username` returns the launches of the Farcaster and X accounts with that username. In `@<number>`, the number is a Farcaster ID when that ID has a profile, else a username. A Solana-only search (`chain=solana`) returns no tokens for `@username`. Both creator searches order the launches by launch date, whatever `sortBy` says: newest first, or oldest first with `sort=asc`. Text needs at least 2 letters or digits: 2 characters match a symbol exactly, 3–10 match a symbol prefix or a name substring, longer terms match either substring. A leading $ is ignored. Results are ordered by 24h volume, exact and prefix symbol matches first on the first page. |
+| `q` | `string` | No | — | Search query (max 100 chars). A token address, pool address or v4 pool id returns that token. A wallet address that is no token or pool returns the launches sent from that wallet, and the tokens it manages by the Verified rule of the Managed tab of its profile (for example a bot or partner launch that made it the admin). It also returns the launches that a registered partner launcher sent for the wallet while the launcher still holds the admin, and the tokens that the first Farcaster bot launched in November 2024 for the person whose profile wallet this is: the list of the creator page of the wallet. `@username` returns the launches of the Farcaster and X accounts with that username. In `@<number>`, the number is a Farcaster ID when that ID has a profile, else a username. A Solana-only search (`chain=solana`) returns no tokens for `@username`. Both creator searches order the launches by launch date, whatever `sortBy` says: newest first, or oldest first with `sort=asc`. Text needs at least 2 letters or digits: 2 characters match a symbol exactly, 3–10 match a symbol prefix or a name substring, longer terms match either substring. A leading $ is ignored. Results are ordered by 24h volume, exact and prefix symbol matches first on the first page. |
 | `fid` | `number` | No | — | Filter by a single Farcaster FID. |
 | `fids` | `string` | No | — | Comma-separated list of Farcaster FIDs. |
 | `msgSender` | `address` | No | — | Filter by deployer wallet address. |
@@ -120,7 +120,7 @@ Buy and sell marks for the token chart. Dev wallets are resolved on the server. 
 | `to` | `number` | Yes | — | Range end as unix seconds. |
 | `wallets` | `string` | No | — | Caller wallets, repeated or comma-separated. At most 8 are used. Ignored unless mine=1. |
 | `mine` | `"0" | "1"` | No | — | Include marks for wallets. Defaults to 0. |
-| `dev` | `"0" | "1"` | No | — | Include dev marks. The server loads msg_sender and the dev-buy recipient, and drops the hot deployer. Defaults to 0. |
+| `dev` | `"0" | "1"` | No | — | Include dev marks. The server loads msg_sender (for a partner launcher launch, the wallet that its launch event names) and the dev-buy recipient, and drops the hot deployer. Defaults to 0. |
 | `kol` | `"0" | "1"` | No | — | Include Codex KOL marks for this token. Defaults to 0. |
 
 **Response:** Trade marks in the requested window. An upstream failure returns an empty list.
@@ -137,7 +137,7 @@ Buy and sell marks for the token chart. Dev wallets are resolved on the server. 
 
 ### GET `/api/tokens/{address}/market`
 
-A token's market numbers and holder count from its pool_market_data row, mapped as the token lists map them. The token page header polls it every 60 seconds.
+A token's market numbers and holder count from its pool_market_data row, mapped as the token lists map them. With the price-now switch on, a token with no trade since its pair token moved shows its last trade price and cap times that move, when its last trade is over an hour old, the market-data job has a price base for the pool, and a pair token price from the last 15 minutes; else the stored values. The token page header polls it every 60 seconds.
 
 **Authentication:** Public
 

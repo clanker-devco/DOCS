@@ -61,7 +61,7 @@ Pins a token image to IPFS for the deploy form and the token metadata editor.
 
 ### POST `/api/x-wallet`
 
-The Clanker wallet of an X account, for a reward or creator role on a site form: the wallet Clanker made for the account, made now when the account has none. A wallet the person linked themselves is never returned.
+The Clanker wallet of an X account, for a reward or creator role on a site form: the wallet Clanker made for the account, or else the wallet the person linked themselves (the wallet a bot launch for that handle pays), made now when the account has none.
 
 **Authentication:** User Auth (Farcaster / Privy)
 
@@ -71,12 +71,12 @@ The Clanker wallet of an X account, for a reward or creator role on a site form:
 |-----------|------|----------|---------|-------------|
 | `handle` | `string` | Yes | — | The X handle, with or without the @. |
 
-**Response:** The wallet address, and the X handle, name, join date and follower count.
+**Response:** The wallet address, whether it is a wallet the person linked themselves (`isLinkedWallet`), and the X handle, name, picture, join date and follower count.
 
 ```json
-{ "address": "0x...", "username": "name", "name": "Name", "createdAt": "2021-03-04T05:06:07.000Z", "followers": 1200 }
+{ "address": "0x...", "isLinkedWallet": false, "username": "name", "name": "Name", "pfpUrl": "https://pbs.twimg.com/...", "createdAt": "2021-03-04T05:06:07.000Z", "followers": 1200 }
 ```
 
-> Requires Farcaster or Privy authentication. 15 lookups and 5 new wallets per sign-in per UTC day, 1,000 lookups and 500 new wallets per UTC day in total, and 10 requests per IP address per minute. Answers 400 for a bad handle or a bot account, 404 when X has no such account, X suspended it or does not show it, or it has no Clanker-made wallet (only a wallet the person linked), and 502 when X or Privy cannot be read or the wallet cannot be made. A retry is safe: it finds a wallet that an earlier request made. Each try counts against the lookup cap, except a try that X did not answer (an X rate limit does count); a make that fails or makes no wallet does not count. A 503 (`code` `limits_unavailable`) means a daily count could not be checked. Over a limit: 429 with `Retry-After` (seconds) and `{ "error", "code": "rate_limited", "retryAfter" }`.
+> Requires Farcaster or Privy authentication. 15 lookups and 5 new wallets per sign-in per UTC day, 1,000 lookups and 500 new wallets per UTC day in total, and 10 requests per IP address per minute. Answers 400 for a bad handle (a bot handle is a handle like any other), 404 when X has no such account, X suspended it or does not show it, or its Clanker account has no Ethereum wallet, and 502 when X or Privy cannot be read or the wallet cannot be made. A retry is safe: it finds a wallet that an earlier request made. Each try counts against the lookup cap, except a try that X did not answer (an X rate limit does count); a make that fails or makes no wallet does not count. A 503 (`code` `limits_unavailable`) means a daily count could not be checked. Each other refusal names itself in `code`: `disabled`, `sign_in_required`, `invalid_handle`, `not_found`, `suspended`, `unavailable`, `no_wallet`, `x_unavailable`, `wallet_unavailable` or `make_failed`; the 429 of a daily cap also has `reason` `lookup_cap` or `make_cap`. Over a limit: 429 with `Retry-After` (seconds) and `{ "error", "code": "rate_limited", "retryAfter" }`.
 
 ---
