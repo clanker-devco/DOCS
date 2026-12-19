@@ -2,11 +2,23 @@
 
 Security audit reports for the Clanker contracts, newest first.
 
-## Clanker v5 (November 2026)
+## Clanker v5 (October–December 2026)
 
 ### XORS
 
-[View audit report](https://drive.google.com/file/d/1e4qWBzvTwGIsPraJnLMhHeJVRI7_56Ix/view?usp=sharing)
+| Date | Report | Scope |
+| --- | --- | --- |
+| December 10, 2026 | [TaxAirdrop](https://drive.google.com/file/d/1rX5cLx9TH538sf2SHF8fYRMWI3u-ESwt/view?usp=sharing) | The airdrop registry and the vault for each airdrop. |
+| December 5, 2026 | [ClankerMigration](https://drive.google.com/file/d/19ANH-Dqgq1CtfgD9dxD_jA0gqxErdum4/view?usp=sharing) | Source review before deployment of the v5 Tax migration contract for Base. The contract changed after this review. |
+| November 16, 2026 | [Tax deployments on six chains](https://drive.google.com/file/d/1xBgANcxIa3vS1CgIj80qrqWO2iQUdrDL/view?usp=sharing) | Deployed code and settings on BNB Chain, Monad, Robinhood Chain, X Layer, Arc and Elysium. |
+| November 4, 2026 | [Tax deployment on Base](https://drive.google.com/file/d/1JEswpGIuLFiSroFEU-b_43-WjvwXBuLF/view?usp=sharing) | Comparison of the 11 deployed contracts with the code that XORS reviewed on October 30. |
+| October 30, 2026 | [Tax Port](https://drive.google.com/file/d/1Vv2y3lnGGK88uwVLfPme_QM96U9Vg0An/view?usp=sharing) | Changes to the Tax contracts for creator rights, fee recipients and token addresses. |
+
+## Clanker v4 (October 2026)
+
+### XORS
+
+[Clanker v4 contracts on Base](https://drive.google.com/file/d/1qgXChghNJ-rih26SnA70x5gObV84u6Gi/view?usp=sharing) (October 19, 2026)
 
 ## Clanker v4.1 (August 2025)
 
