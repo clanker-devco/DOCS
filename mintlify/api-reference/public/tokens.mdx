@@ -226,7 +226,7 @@ A Clanker token's 50 largest wallets from Codex, largest first, with each one's 
 |-----------|------|----------|---------|-------------|
 | `address` | `address` | Yes | — | Token contract address. |
 
-**Response:** `amount` is in whole tokens and `percent` is the share of the total supply (0 to 100). `label` names a wallet that is the pool (on Base, the Uniswap v4 PoolManager for a v4 pool), a Clanker locker, vault, airdrop or presale contract, a burn address or the token admin (`Creator`); otherwise it is null. `count` is the number of holders and `top10Percent` the share of the 10 largest. `status` is `disabled`, with an empty list, when Codex keeps no holder list for the token or does not index the chain.
+**Response:** `amount` is in whole tokens and `percent` is the share of the total supply (0 to 100). `label` names a wallet that is the pool (on Base and Robinhood Chain, the Uniswap v4 PoolManager for a v4 pool), a Clanker locker, vault, airdrop or presale contract, a burn address or the token admin (`Creator`); otherwise it is null. `count` is the number of holders and `top10Percent` the share of the 10 largest. `status` is `disabled`, with an empty list, when Codex keeps no holder list for the token or does not index the chain.
 
 ```json
 {
