@@ -4,7 +4,7 @@ Endpoints for searching, listing, and retrieving Clanker token data.
 
 ### GET `/api/tokens`
 
-Search and list Clanker tokens with filters, sorting, and cursor-based pagination. The list by launch date (the default order, and `sortBy=deployed-at`) and a text search leave out the tokens of a bulk launch wallet until such a token has $100 of 24-hour volume (a Champagne token is never left out): a wallet that sent 10 or more launches for one admin within 24 hours in the last 7 days. A search by token address, pool or wallet, an `@username` search, and the `fid`, `fids` and `msgSender` filters still return these tokens. `total` and `tokensDeployed` are the estimated count of the listed tokens. The sitemap, `/api/tokens/search/for-goplus` and the bot data views do not use this rule.
+Search and list Clanker tokens with filters, sorting, and cursor-based pagination. The list by launch date (the default order, and `sortBy=deployed-at`) and a text search leave out the tokens of a bulk launch wallet until such a token has $100 of 24-hour volume (a Champagne token is never left out): a wallet that sent 10 or more launches for one admin within 24 hours in the last 7 days. A search by token address, pool or wallet, an `@username` search, and the `fid`, `fids` and `msgSender` filters still return these tokens. `total` and `tokensDeployed` are the estimated count of the listed tokens. The sitemap, `/api/tokens/search/for-goplus` and the bot data views do not use this rule. The list also has tokens of partner launchpads: their `type` is "external" and `launchpad` gives the `id` and `name` of the launchpad. They are not Clanker contracts, so the fee, claim and liquidity routes answer for them as for an unknown token.
 
 **Authentication:** Public
 
@@ -49,7 +49,7 @@ Search and list Clanker tokens with filters, sorting, and cursor-based paginatio
 
 ### GET `/api/tokens/trending`
 
-Returns the Trending list (the homepage Trending tab), ranked every minute from clanker.world market data. Cached for 15 seconds.
+Returns the Trending list (the homepage Trending tab), ranked every minute from clanker.world market data. Cached for 15 seconds. The list also has tokens of partner launchpads: their `type` is "external" and `launchpad` gives the `id` and `name` of the launchpad. They are not Clanker contracts, so the fee, claim and liquidity routes answer for them as for an unknown token.
 
 **Authentication:** Public
 
