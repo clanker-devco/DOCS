@@ -89,12 +89,14 @@ Do not send tokens directly to an airdrop's vault. Only **Create airdrop** depos
 
 ## For developers
 
-Each chain has one Airdrop contract, which holds the airdrops of all v5 tokens on that chain:
+Base and Robinhood Chain each have one Airdrop contract, which holds the airdrops of all v5 tokens on that chain:
 
-* Base: `0x6389A2a5FdC852045eE3eeb1Bf58077F09DCA674`
-* Robinhood Chain: `0xc25FfE6374EdcCb5bFCcA3b9684046a426AbCE6A`
+* Base (8453): `0x6389A2a5FdC852045eE3eeb1Bf58077F09DCA674`
+* Robinhood Chain (4663): `0xc25FfE6374EdcCb5bFCcA3b9684046a426AbCE6A`
 
-Each airdrop has its own vault, which holds its deposit. The contract has no owner and no admin functions.
+Use each address only on its own chain. On Base, `0xc25FfE6374EdcCb5bFCcA3b9684046a426AbCE6A` is a different contract.
+
+Each airdrop has its own vault, which holds its deposit. Neither contract has an owner or admin functions.
 
 * **Any wallet can create an airdrop** for a token that the v5 factory on the same chain launched. The caller must first approve `amount` for the Airdrop contract. The contract marks an airdrop as a creator airdrop when the token's current creator funds it. clanker.world shows only creator airdrops.
 * **The wallet list is a Merkle tree** in the OpenZeppelin `StandardMerkleTree` format, with `(address, uint256)` values. Amounts are in the token's base units.
