@@ -45,6 +45,7 @@ The creator manages a v5 token from its Admin page on clanker.world: claim rewar
 | X Layer (196)          | Yes           | Yes | When open | When open     |
 | Arc (5042)             | Yes           | Yes | When open | When open     |
 | Elysium (99901)        | Yes           | Yes | When open | When open     |
+| Ink (57073)            | Yes           | Yes | When open | When open     |
 
 ## Earlier versions
 

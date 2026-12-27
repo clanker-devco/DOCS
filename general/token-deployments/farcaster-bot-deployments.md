@@ -27,7 +27,7 @@ The bot uses only the values you write. See [Token Deployments](../token-deploym
 
 ## Chains
 
-The bot deploys on Base by default. Name another chain in your post to deploy there. X Layer, Arc and Elysium are available when they are open for bot launches.
+The bot deploys on Base by default. Name another chain in your post to deploy there. X Layer, Arc, Elysium and Ink are available when they are open for bot launches.
 
 | Chain                  | X         | Farcaster | Example phrase |
 | ---------------------- | --------- | --------- | -------------- |
@@ -38,6 +38,7 @@ The bot deploys on Base by default. Name another chain in your post to deploy th
 | X Layer (196)          | When open | When open | `on x layer`   |
 | Arc (5042)             | When open | When open | `on arc`       |
 | Elysium (99901)        | When open | When open | `on elysium`   |
+| Ink (57073)            | When open | When open | `on ink`       |
 
 ## Limits
 

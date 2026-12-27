@@ -17,6 +17,7 @@ The lists below were read from each factory with `quoteConfig(address)`, which r
 | [X Layer](#x-layer-196) | OKB, USDC | 1 | 45 |
 | [Arc](#arc-5042) | USDC | 1 | — |
 | [Elysium](#elysium-99901) | HYPE, USDC | — | — |
+| [Ink](#ink-57073) | ETH, USDC, USD₮0 | — | — |
 
 ### Base: 8453
 
@@ -980,6 +981,16 @@ Arc's native coin is USDC, so Arc pairs use the USDC token at `0x360000000000000
 | USD Coin (USDC) | 0xb47c4C8F73F009CC0C0d3f92B388d13E293F0B65 | 6        |
 
 The Elysium pairs come from the clanker.world factory registry. Elysium has no public RPC, so they are not read on chain here. clanker.world launches on Elysium pair with HYPE, because Elysium has no HYPE/USDC pool for a creator buy.
+
+### Ink: 57073
+
+| Token         | Address                                    | Decimals |
+| ------------- | ------------------------------------------ | -------- |
+| Ether (ETH)   | 0x0000000000000000000000000000000000000000 | 18       |
+| USDC (USDC)   | 0x2D270e6886d130D724215A266106e6832161EAEd | 6        |
+| USD₮0 (USD₮0) | 0x0200C29006150606B650577BBE7B6248F58470c1 | 6        |
+
+The Ink pairs were read on December 25, 2026.
 
 For the ETH pair on Base, pass the WETH address (`0x4200000000000000000000000000000000000006`) as `pool.pairedToken` when you deploy through the API. See [API Deployments](../general/token-deployments/v5-deployments.md) and the [Deployment](../api-reference/authenticated/deployment.md) endpoint reference. Contract details are in the [v5 contracts](core-contracts/v5.md).
 
