@@ -2,7 +2,7 @@
 
 The creator of a Clanker v5 token can airdrop the token to a list of wallets after launch. The creator deposits the tokens, and each wallet on the list claims its amount on the token page. Claims can start at a later date, and the tokens can unlock over time.
 
-Airdrops are available for v5 tokens on Base.
+Airdrops are available for v5 tokens on Base and Robinhood Chain.
 
 ## Create an airdrop
 
@@ -89,9 +89,16 @@ Do not send tokens directly to an airdrop's vault. Only **Create airdrop** depos
 
 ## For developers
 
-One Airdrop contract on Base holds the airdrops of all v5 tokens: `0x6389A2a5FdC852045eE3eeb1Bf58077F09DCA674`. Each airdrop has its own vault, which holds its deposit. The contract has no owner and no admin functions.
+Base and Robinhood Chain each have one Airdrop contract, which holds the airdrops of all v5 tokens on that chain:
 
-* **Any wallet can create an airdrop** for a token that the Base v5 factory launched. The caller must first approve `amount` for the Airdrop contract. The contract marks an airdrop as a creator airdrop when the token's current creator funds it. clanker.world shows only creator airdrops.
+* Base (8453): `0x6389A2a5FdC852045eE3eeb1Bf58077F09DCA674`
+* Robinhood Chain (4663): `0xc25FfE6374EdcCb5bFCcA3b9684046a426AbCE6A`
+
+Use each address only on its own chain. On Base, `0xc25FfE6374EdcCb5bFCcA3b9684046a426AbCE6A` is a different contract.
+
+Each airdrop has its own vault, which holds its deposit. Neither contract has an owner or admin functions.
+
+* **Any wallet can create an airdrop** for a token that the v5 factory on the same chain launched. The caller must first approve `amount` for the Airdrop contract. The contract marks an airdrop as a creator airdrop when the token's current creator funds it. clanker.world shows only creator airdrops.
 * **The wallet list is a Merkle tree** in the OpenZeppelin `StandardMerkleTree` format, with `(address, uint256)` values. Amounts are in the token's base units.
 * **A claim pays the listed wallet.** Any wallet can send a claim, and the tokens always go to the listed wallet. A claim to the zero address, the token, the Airdrop contract or an airdrop vault fails, so nobody can claim an amount listed for one of them.
 * **The deposit limits the claims.** The contract does not compare the list total with the deposit. If the list total is more than the deposit, the first claims can use all of it, and later wallets get less or nothing. clanker.world deposits exactly the list total.
