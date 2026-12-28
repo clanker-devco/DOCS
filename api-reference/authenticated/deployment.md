@@ -18,7 +18,7 @@ Deploy a new Clanker V5 token. V5 is the only launch protocol: a request without
 | `rewards` | `array` | No | — | Reward splits: [{ recipient, admin, allocation, rewardsToken? }]. Allocations must sum to 100. Rewards are paid in the pair currency (native coin for the wrapped native token), so rewardsToken must be Paired or unset. Defaults to tokenAdmin with 100. |
 | `pool` | `object` | No | — | { pairedToken? }: the wrapped native token (launches against the native coin), the chain stable (not on Elysium, where only the native coin is offered), or another quote that the V5 factory registers. Defaults to the native coin, or the stable on a chain without a native quote. Other pool settings give 400. |
 | `context` | `object` | No | — | Social context. Only Bankr sets its own; other partners get their label and FID. |
-| `chainId` | `number` | No | 8453 | Chain to deploy on: Base (8453), BNB Chain (56), Monad (143), Robinhood Chain (4663), X Layer (196), Arc (5042) or Elysium (99901), when V5 is open there. Any other chain returns 400. |
+| `chainId` | `number` | No | 8453 | Chain to deploy on: Base (8453), BNB Chain (56), Monad (143), Robinhood Chain (4663), X Layer (196), Arc (5042), Elysium (99901) or Ink (57073), when V5 is open there. Any other chain returns 400. |
 | `dryRun` | `boolean` | No | false | Build the launch without sending it. Returns nativeLaunchFee. |
 
 **Response:** Deployment result with expected token address.
