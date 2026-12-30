@@ -128,7 +128,7 @@ Saves an airdrop Merkle tree for a token. The tree must hash to merkleRoot, and 
 | `tokenAddress` | `address` | Yes | — | Token contract address. |
 | `merkleRoot` | `string` | Yes | — | Hex-encoded Merkle root. |
 | `tree` | `object` | Yes | — | MerkleTreeDump object. |
-| `enqueue` | `boolean` | No | false | If true, save is enqueued asynchronously. |
+| `enqueue` | `boolean` | No | false | If true, save is enqueued asynchronously. A tree that does not match merkleRoot, or an indexed token without this airdrop root, gets a 400. |
 | `delaySeconds` | `number` | No | 10 | Delay before enqueued save executes. |
 
 **Response:** Success confirmation.
